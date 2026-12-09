@@ -1,0 +1,335 @@
+{
+  "schema_version": "1.0",
+  "nature": "GENERIC_RECURSIVE_BLUEPRINT_NOT_INSTANCE",
+  "contract": "ID_RACINE.md",
+  "root_gate_ref": "MATRICE_SYNTAXONOMIE.json#root_gate",
+  "branches": [
+    {
+      "id": "ROOT-BR-ORG",
+      "label": "Organisation",
+      "example_path": "Organisation > portefeuille > programme > projet > sous-projet récursif > chantier > sous-chantier récursif > lot > sous-lot > unité > tâche > sous-tâche > action > résultat > preuve",
+      "axes": [
+        "N01",
+        "N04"
+      ],
+      "status": "TEMPLATE",
+      "expand_recursively": true,
+      "native_creation": false
+    },
+    {
+      "id": "ROOT-BR-CT",
+      "label": "ChatGPT",
+      "example_path": "Compte/espace > projet éventuel > conversation > branche > message/occurrence > réponse finale > fragment > unité de connaissance > source/locateur",
+      "axes": [
+        "N02",
+        "N03"
+      ],
+      "status": "TEMPLATE",
+      "expand_recursively": true,
+      "native_creation": false
+    },
+    {
+      "id": "ROOT-BR-DR",
+      "label": "Drive",
+      "example_path": "Drive > dossier > sous-dossier récursif > document/registre > feuille/section > rubrique récursive > paragraphe/ligne > cellule/fragment > révision/preuve",
+      "axes": [
+        "N05"
+      ],
+      "status": "TEMPLATE",
+      "expand_recursively": true,
+      "native_creation": false
+    },
+    {
+      "id": "ROOT-BR-GH",
+      "label": "GitHub",
+      "example_path": "Organisation > repository > ref/révision > répertoire récursif > fichier > module/symbole > classe/fonction/méthode > contrat/paramètre > test/preuve",
+      "axes": [
+        "N06",
+        "N08"
+      ],
+      "status": "TEMPLATE",
+      "expand_recursively": true,
+      "native_creation": false
+    },
+    {
+      "id": "ROOT-BR-GH-WORK",
+      "label": "GitHub travaux",
+      "example_path": "GitHub Project/Repository > issue > sous-issue > tâche > branche > PR > commit > workflow run > job > step > check/artefact",
+      "axes": [
+        "N04",
+        "N06",
+        "N11"
+      ],
+      "status": "TEMPLATE",
+      "expand_recursively": true,
+      "native_creation": false
+    },
+    {
+      "id": "ROOT-BR-MC",
+      "label": "MCP",
+      "example_path": "Projet fournisseur > instance > catalogue > capacité > contrat > schéma > propriété récursive > invocation > résultat > preuve",
+      "axes": [
+        "N09"
+      ],
+      "status": "TEMPLATE",
+      "expand_recursively": true,
+      "native_creation": false
+    },
+    {
+      "id": "ROOT-BR-MC-OPS",
+      "label": "MCP gouvernance",
+      "example_path": "Scope > session > mandat/admission > tâche > étape > reçu > checkpoint",
+      "axes": [
+        "N04",
+        "N09"
+      ],
+      "status": "TEMPLATE",
+      "expand_recursively": true,
+      "native_creation": false
+    },
+    {
+      "id": "ROOT-BR-CL",
+      "label": "Cloud",
+      "example_path": "Fournisseur > compte > serveur > environnement > répertoire récursif/service > conteneur/processus > composant > configuration non secrète > observation/preuve",
+      "axes": [
+        "N10",
+        "N11"
+      ],
+      "status": "TEMPLATE",
+      "expand_recursively": true,
+      "native_creation": false
+    },
+    {
+      "id": "ROOT-BR-PL",
+      "label": "Plesk",
+      "example_path": "Instance > abonnement > domaine > sous-domaine > vhost > document root/proxy > service > paramètre non secret > observation",
+      "axes": [
+        "N10"
+      ],
+      "status": "TEMPLATE",
+      "expand_recursively": true,
+      "native_creation": false
+    },
+    {
+      "id": "ROOT-BR-AP",
+      "label": "Application",
+      "example_path": "Produit > instance > domaine métier > module > sous-module récursif > fonctionnalité > sous-fonctionnalité récursive > action/parcours > résultat/test",
+      "axes": [
+        "N07",
+        "N12"
+      ],
+      "status": "TEMPLATE",
+      "expand_recursively": true,
+      "native_creation": false
+    },
+    {
+      "id": "ROOT-BR-DATA",
+      "label": "Données",
+      "example_path": "Service/base > schéma > table/collection > colonne/champ récursif > contrainte/contrat > migration > preuve autorisée",
+      "axes": [
+        "N08",
+        "N10"
+      ],
+      "status": "TEMPLATE",
+      "expand_recursively": true,
+      "native_creation": false
+    },
+    {
+      "id": "ROOT-BR-PLUGIN",
+      "label": "Plugins transversaux",
+      "example_path": "Fournisseur > plugin/app/extension > release > skill/module > capacité > contrat > paramètre > invocation > résultat/preuve",
+      "axes": [
+        "N09",
+        "N12"
+      ],
+      "status": "TEMPLATE",
+      "expand_recursively": true,
+      "native_creation": false
+    },
+    {
+      "id": "ROOT-BR-KB",
+      "label": "CHKB",
+      "example_path": "Livre > partie > chapitre > section > rubrique récursive > unité atomique > occurrence source > locateur > version/preuve",
+      "axes": [
+        "N03",
+        "N05"
+      ],
+      "status": "TEMPLATE",
+      "expand_recursively": true,
+      "native_creation": false
+    },
+    {
+      "id": "ROOT-BR-REG",
+      "label": "Registres",
+      "example_path": "Autorité > registre > catégorie > enregistrement > champ > valeur versionnée > source/preuve",
+      "axes": [
+        "N03",
+        "N05"
+      ],
+      "status": "TEMPLATE",
+      "expand_recursively": true,
+      "native_creation": false
+    },
+    {
+      "id": "ROOT-BR-TIME",
+      "label": "Chronologie",
+      "example_path": "Racine > flux/branche > événement > occurrence > version > reçu > checkpoint",
+      "axes": [
+        "N03",
+        "N04",
+        "N11"
+      ],
+      "status": "TEMPLATE",
+      "expand_recursively": true,
+      "native_creation": false
+    },
+    {
+      "id": "ROOT-BR-REL",
+      "label": "Relations",
+      "example_path": "Racine > chaîne > segment > relation contextualisée > mécanisme/contrat > preuve > version/checkpoint",
+      "axes": [
+        "N03",
+        "N09",
+        "N12"
+      ],
+      "status": "TEMPLATE",
+      "expand_recursively": true,
+      "native_creation": false
+    }
+  ],
+  "node_states": [
+    "TEMPLATE",
+    "PLANNED",
+    "CANDIDATE",
+    "DISCOVERED",
+    "VERIFIED",
+    "REGISTERED",
+    "RETIRED",
+    "NOT_APPLICABLE"
+  ],
+  "coverage_states_ref": "MATRICE_SYNTAXONOMIE.json#diagnostic_statuses",
+  "identity": {
+    "key": [
+      "kind",
+      "authority",
+      "authority_scope",
+      "source_id"
+    ],
+    "logical_id": "stable authority-allocated; independent of label/path/parent",
+    "template_slot_key": [
+      "root_context",
+      "template_type",
+      "parent_context",
+      "slot_discriminator"
+    ],
+    "no_fake_native_id": true,
+    "no_permission_inheritance": true
+  },
+  "node_fields": [
+    "root_refs",
+    "node_id",
+    "identity",
+    "type",
+    "role",
+    "label",
+    "primary_parent_ref",
+    "other_parent_refs",
+    "children_refs",
+    "ancestor_refs",
+    "display_path",
+    "depth",
+    "template_ref",
+    "structure_status",
+    "coverage_status",
+    "source_ref",
+    "source_revision",
+    "version_ref",
+    "valid_from",
+    "valid_to",
+    "recorded_at",
+    "evidence_refs",
+    "authority_scope",
+    "access_boundary",
+    "checkpoint_ref",
+    "next_action"
+  ],
+  "relation_fields": [
+    "relation_id",
+    "root_context",
+    "source_ref",
+    "target_ref",
+    "native_type_or_mapped_type",
+    "direction",
+    "scope",
+    "mechanism_ref",
+    "contract_version",
+    "valid_from",
+    "valid_to",
+    "recorded_at",
+    "evidence_refs",
+    "qualification",
+    "supersedes_ref"
+  ],
+  "event_fields": [
+    "event_id",
+    "root_context",
+    "subject_refs",
+    "event_type",
+    "source_occurrence_id",
+    "event_time",
+    "time_precision",
+    "observed_at",
+    "recorded_at",
+    "sequence_in_stream",
+    "stream_id",
+    "causal_predecessor_refs",
+    "before_revision",
+    "after_revision",
+    "source_ref",
+    "evidence_refs",
+    "correction_of",
+    "persistence_receipt_ref"
+  ],
+  "invariants": [
+    "containment_acyclic",
+    "cross_links_may_cycle",
+    "no_duplicate_contextual_identity",
+    "one_occurrence_many_references",
+    "stable_identity_on_move",
+    "append_only_history_with_corrections",
+    "separate_event_observation_recording_times",
+    "no_inferred_timestamps",
+    "no_cursors_without_receipts",
+    "no_implicit_native_creation",
+    "no_scope_expansion",
+    "resume_frontier_on_budget_limit"
+  ],
+  "projections": [
+    "hierarchy_as_of",
+    "chronology_by_stream",
+    "causal_graph",
+    "cross_universe_mesh",
+    "planned_vs_observed",
+    "coverage_by_node",
+    "descendant_checkpoint",
+    "root_composite_state"
+  ],
+  "preparation_order": [
+    "resolve_root",
+    "adopt_existing_authorities",
+    "prepare_applicable_template_slots",
+    "enumerate_and_bind_existing_children",
+    "expand_applicable_children",
+    "record_events_and_cross_links",
+    "persist_authorized_deltas",
+    "verify_receipts_and_frontier"
+  ],
+  "root_coordinate_blueprint": "COORDONNEES_RACINE.json",
+  "root_coordinate_preparation": "After resolved root, before descendant population; bind slots to branches, preserve scope and history",
+  "preconstruction": {
+    "catalogue_ref": "CATALOGUE_GLOBAL.json",
+    "processes_ref": "PROCESSUS_UNIVERS.json",
+    "maturity_ref": "NIVEAUX_MATURITE.json",
+    "recursive_preparation": true
+  }
+}
