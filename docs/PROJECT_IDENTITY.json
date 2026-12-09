@@ -1,0 +1,14 @@
+{
+  "product": "CHKC Universal",
+  "product_root_id": null,
+  "master_project_id": null,
+  "root_resolution_status": "PENDING_NATIVE_AUTHORITY",
+  "repository": {
+    "full_name": "chainsolutions-wealthtech/chkc-universal",
+    "id": "1489975112",
+    "visibility": "public",
+    "default_branch": "main"
+  },
+  "private_instance_bindings": "OUTSIDE_PUBLIC_REPOSITORY",
+  "status": "PUBLIC_BOOTSTRAP"
+}

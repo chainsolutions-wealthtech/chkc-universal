@@ -1,0 +1,2874 @@
+{
+  "schema_version": "1.0",
+  "nature": "GENERIC_PROCESS_CATALOGUE_NOT_EXECUTED",
+  "internal_processes": [
+    {
+      "id": "PROC-CT-01",
+      "surface": "CT",
+      "label": "Identification",
+      "activities": [
+        {
+          "id": "PROC-CT-01-01",
+          "label": "Identifier compte/espace",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-01-02",
+          "label": "inventorier projets",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-01-03",
+          "label": "inventorier conversations",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-01-04",
+          "label": "résoudre identités et filiations",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-01-05",
+          "label": "retrouver racines",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-CT-02",
+      "surface": "CT",
+      "label": "Préparation projet",
+      "activities": [
+        {
+          "id": "PROC-CT-02-01",
+          "label": "Adopter ou préparer projet",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-02-02",
+          "label": "organiser projet",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-02-03",
+          "label": "préparer conversations spécialisées",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-02-04",
+          "label": "définir missions",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-02-05",
+          "label": "préparer sources",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-CT-03",
+      "surface": "CT",
+      "label": "Paramétrage",
+      "activities": [
+        {
+          "id": "PROC-CT-03-01",
+          "label": "Préparer instructions projet",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-03-02",
+          "label": "instructions conversationnelles",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-03-03",
+          "label": "règles de travail",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-03-04",
+          "label": "règles de continuité",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-03-05",
+          "label": "modèles et capacités",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-CT-04",
+      "surface": "CT",
+      "label": "Plugins et agents",
+      "activities": [
+        {
+          "id": "PROC-CT-04-01",
+          "label": "Inventorier plugins",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-04-02",
+          "label": "identifier Skills",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-04-03",
+          "label": "préparer connecteurs",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-04-04",
+          "label": "agents et DOT applicables",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-04-05",
+          "label": "qualifier capacités",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-CT-05",
+      "surface": "CT",
+      "label": "Mémoire et coordination",
+      "activities": [
+        {
+          "id": "PROC-CT-05-01",
+          "label": "Organiser contributions",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-05-02",
+          "label": "conserver originaux accessibles",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-05-03",
+          "label": "sommaire directeur",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-05-04",
+          "label": "passations",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-05-05",
+          "label": "ISA/SCCI/CHKC",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-CT-06",
+      "surface": "CT",
+      "label": "Qualification et évolution",
+      "activities": [
+        {
+          "id": "PROC-CT-06-01",
+          "label": "Vérifier rattachements",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-06-02",
+          "label": "couverture connaissances",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-06-03",
+          "label": "actualiser instructions",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-06-04",
+          "label": "préserver versions",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CT-06-05",
+          "label": "préparer reprise",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-DR-01",
+      "surface": "DR",
+      "label": "Identification",
+      "activities": [
+        {
+          "id": "PROC-DR-01-01",
+          "label": "Identifier comptes",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-01-02",
+          "label": "inventorier dossiers",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-01-03",
+          "label": "retrouver dossiers projets",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-01-04",
+          "label": "documents maîtres",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-01-05",
+          "label": "registres",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-DR-02",
+      "surface": "DR",
+      "label": "Préparation documentaire",
+      "activities": [
+        {
+          "id": "PROC-DR-02-01",
+          "label": "Préparer dossier racine",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-02-02",
+          "label": "sous-dossiers",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-02-03",
+          "label": "structures récursives",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-02-04",
+          "label": "modèles documentaires",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-02-05",
+          "label": "CHKB",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-DR-03",
+      "surface": "DR",
+      "label": "Constitution",
+      "activities": [
+        {
+          "id": "PROC-DR-03-01",
+          "label": "Adopter documents",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-03-02",
+          "label": "constituer dossiers nécessaires",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-03-03",
+          "label": "documents manquants",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-03-04",
+          "label": "registres et matrices",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-03-05",
+          "label": "journaux liaison",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-DR-04",
+      "surface": "DR",
+      "label": "Paramétrage",
+      "activities": [
+        {
+          "id": "PROC-DR-04-01",
+          "label": "Classement",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-04-02",
+          "label": "conventions nommage",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-04-03",
+          "label": "autorités",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-04-04",
+          "label": "permissions nécessaires",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-04-05",
+          "label": "versionnement",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-DR-05",
+      "surface": "DR",
+      "label": "Conservation",
+      "activities": [
+        {
+          "id": "PROC-DR-05-01",
+          "label": "Originaux accessibles",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-05-02",
+          "label": "capitaliser connaissances",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-05-03",
+          "label": "relations",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-05-04",
+          "label": "mise à jour sans écrasement",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-05-05",
+          "label": "vérifier persistance",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-DR-06",
+      "surface": "DR",
+      "label": "Qualification",
+      "activities": [
+        {
+          "id": "PROC-DR-06-01",
+          "label": "Révisions",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-06-02",
+          "label": "doublons",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-06-03",
+          "label": "références",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-06-04",
+          "label": "lacunes",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-DR-06-05",
+          "label": "checkpoints",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-GH-01",
+      "surface": "GH",
+      "label": "Identification",
+      "activities": [
+        {
+          "id": "PROC-GH-01-01",
+          "label": "Comptes et organisations",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-01-02",
+          "label": "repositories",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-01-03",
+          "label": "Repository ID",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-01-04",
+          "label": "ID Racine",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-01-05",
+          "label": "adopter ou préparer repository",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-GH-02",
+      "surface": "GH",
+      "label": "Technique",
+      "activities": [
+        {
+          "id": "PROC-GH-02-01",
+          "label": "Identifier méthode native",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-02-02",
+          "label": "examiner GRT",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-02-03",
+          "label": "Loop Engineering",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-02-04",
+          "label": "GitHub-first",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-02-05",
+          "label": "fabrique autonome",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-02-06",
+          "label": "méthode personnalisée",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-GH-03",
+      "surface": "GH",
+      "label": "Paramétrage repository",
+      "activities": [
+        {
+          "id": "PROC-GH-03-01",
+          "label": "Métadonnées",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-03-02",
+          "label": "visibilité",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-03-03",
+          "label": "branches",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-03-04",
+          "label": "protections",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-03-05",
+          "label": "Rulesets",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-03-06",
+          "label": "permissions",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-03-07",
+          "label": "environnements",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-03-08",
+          "label": "variables et références de secrets",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-GH-04",
+      "surface": "GH",
+      "label": "Documentation",
+      "activities": [
+        {
+          "id": "PROC-GH-04-01",
+          "label": "README.md",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-04-02",
+          "label": "AGENTS.md",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-04-03",
+          "label": "ARCHITECTURE.md",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-04-04",
+          "label": "SOURCE_OF_TRUTH.md",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-04-05",
+          "label": "ROADMAP.md",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-04-06",
+          "label": "TASKS.md ou TODO.md",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-04-07",
+          "label": "SUIVI.md",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-04-08",
+          "label": "décisions",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-GH-05",
+      "surface": "GH",
+      "label": "Apps et automatisation",
+      "activities": [
+        {
+          "id": "PROC-GH-05-01",
+          "label": "Inventorier Apps",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-05-02",
+          "label": "installations",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-05-03",
+          "label": "préparer Apps",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-05-04",
+          "label": "qualifier permissions",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-05-05",
+          "label": "webhooks",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-05-06",
+          "label": "workflows Actions",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-GH-06",
+      "surface": "GH",
+      "label": "Construction",
+      "activities": [
+        {
+          "id": "PROC-GH-06-01",
+          "label": "Architecture",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-06-02",
+          "label": "répertoires",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-06-03",
+          "label": "modules",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-06-04",
+          "label": "fonctionnalités",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-06-05",
+          "label": "API",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-06-06",
+          "label": "dépendances",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-06-07",
+          "label": "tests",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-GH-07",
+      "surface": "GH",
+      "label": "Qualification publication",
+      "activities": [
+        {
+          "id": "PROC-GH-07-01",
+          "label": "CI",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-07-02",
+          "label": "tests admissibles",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-07-03",
+          "label": "builds",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-07-04",
+          "label": "artefacts",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-07-05",
+          "label": "releases",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-07-06",
+          "label": "versions",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-GH-07-07",
+          "label": "déploiements",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-MC-01",
+      "surface": "MC",
+      "label": "Découverte",
+      "activities": [
+        {
+          "id": "PROC-MC-01-01",
+          "label": "Instances MCP",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-01-02",
+          "label": "Apps",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-01-03",
+          "label": "transports",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-01-04",
+          "label": "outils",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-01-05",
+          "label": "contrats",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-01-06",
+          "label": "versions exposées",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-MC-02",
+      "surface": "MC",
+      "label": "Préparation projet",
+      "activities": [
+        {
+          "id": "PROC-MC-02-01",
+          "label": "Registre projet",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-02-02",
+          "label": "Project UID",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-02-03",
+          "label": "mappings",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-02-04",
+          "label": "repositories",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-02-05",
+          "label": "serveurs et domaines",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-02-06",
+          "label": "continuités",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-MC-03",
+      "surface": "MC",
+      "label": "Paramétrage",
+      "activities": [
+        {
+          "id": "PROC-MC-03-01",
+          "label": "Configurations",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-03-02",
+          "label": "scopes",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-03-03",
+          "label": "permissions",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-03-04",
+          "label": "sessions admissibles",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-03-05",
+          "label": "mandats et admissions",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-MC-04",
+      "surface": "MC",
+      "label": "Catalogue capacités",
+      "activities": [
+        {
+          "id": "PROC-MC-04-01",
+          "label": "Opérations attendues",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-04-02",
+          "label": "rechercher capacités",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-04-03",
+          "label": "contrats",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-04-04",
+          "label": "paramètres",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-04-05",
+          "label": "composer capacités",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-04-06",
+          "label": "diagnostic manque",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-MC-05",
+      "surface": "MC",
+      "label": "Évolution",
+      "activities": [
+        {
+          "id": "PROC-MC-05-01",
+          "label": "Réutiliser mécanismes propriétaires",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-05-02",
+          "label": "extensions natives",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-05-03",
+          "label": "développer outils manquants",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-05-04",
+          "label": "qualifier contrats",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-05-05",
+          "label": "Governed Deploy",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-05-06",
+          "label": "propagation client",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-MC-06",
+      "surface": "MC",
+      "label": "Qualification",
+      "activities": [
+        {
+          "id": "PROC-MC-06-01",
+          "label": "Alignement GitHub runtime",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-06-02",
+          "label": "invocabilité",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-06-03",
+          "label": "effets",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-06-04",
+          "label": "résultats",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-MC-06-05",
+          "label": "preuves et checkpoints",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-CL-01",
+      "surface": "CL",
+      "label": "Inventaire",
+      "activities": [
+        {
+          "id": "PROC-CL-01-01",
+          "label": "Fournisseurs",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-01-02",
+          "label": "serveurs",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-01-03",
+          "label": "environnements",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-01-04",
+          "label": "services",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-01-05",
+          "label": "ressources et capacités",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-CL-02",
+      "surface": "CL",
+      "label": "Destination",
+      "activities": [
+        {
+          "id": "PROC-CL-02-01",
+          "label": "Sélection serveur",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-02-02",
+          "label": "capacité accueil",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-02-03",
+          "label": "environnement",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-02-04",
+          "label": "répertoires",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-02-05",
+          "label": "dépendances infrastructure",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-CL-03",
+      "surface": "CL",
+      "label": "Configuration système",
+      "activities": [
+        {
+          "id": "PROC-CL-03-01",
+          "label": "Utilisateurs et permissions",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-03-02",
+          "label": "réseau",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-03-03",
+          "label": "runtimes",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-03-04",
+          "label": "Docker ou PM2",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-03-05",
+          "label": "bases de données",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-03-06",
+          "label": "volumes et stockage",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-CL-04",
+      "surface": "CL",
+      "label": "Installation construction",
+      "activities": [
+        {
+          "id": "PROC-CL-04-01",
+          "label": "Checkouts Git",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-04-02",
+          "label": "dépendances autorisées",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-04-03",
+          "label": "construire composants",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-04-04",
+          "label": "images ou artefacts",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-04-05",
+          "label": "services",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-CL-05",
+      "surface": "CL",
+      "label": "Déploiement",
+      "activities": [
+        {
+          "id": "PROC-CL-05-01",
+          "label": "Version admissible",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-05-02",
+          "label": "publication",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-05-03",
+          "label": "dépendances",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-05-04",
+          "label": "démarrage selon mandat",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-05-05",
+          "label": "runtime",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-05-06",
+          "label": "rollback",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-CL-06",
+      "surface": "CL",
+      "label": "Exploitation",
+      "activities": [
+        {
+          "id": "PROC-CL-06-01",
+          "label": "Observer ressources",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-06-02",
+          "label": "surveiller services",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-06-03",
+          "label": "diagnostiquer incidents",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-06-04",
+          "label": "sauvegardes",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-06-05",
+          "label": "restauration",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-CL-06-06",
+          "label": "preuves",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-PL-01",
+      "surface": "PL",
+      "label": "Inventaire",
+      "activities": [
+        {
+          "id": "PROC-PL-01-01",
+          "label": "Instances",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-01-02",
+          "label": "abonnements",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-01-03",
+          "label": "domaines",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-01-04",
+          "label": "sous-domaines",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-01-05",
+          "label": "vhosts",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-01-06",
+          "label": "extensions",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-PL-02",
+      "surface": "PL",
+      "label": "Destination",
+      "activities": [
+        {
+          "id": "PROC-PL-02-01",
+          "label": "Domaine parent",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-02-02",
+          "label": "adopter sous-domaine",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-02-03",
+          "label": "préparer nouveau sous-domaine",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-02-04",
+          "label": "slug contextualisé",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-02-05",
+          "label": "collisions",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-02-06",
+          "label": "serveur propriétaire",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-PL-03",
+      "surface": "PL",
+      "label": "Constitution paramétrage",
+      "activities": [
+        {
+          "id": "PROC-PL-03-01",
+          "label": "Prévisualiser provisionnement",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-03-02",
+          "label": "créer ressources autorisées",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-03-03",
+          "label": "répertoires",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-03-04",
+          "label": "document roots",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-03-05",
+          "label": "utilisateurs",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-03-06",
+          "label": "paramètres hébergement",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-PL-04",
+      "surface": "PL",
+      "label": "Routage services",
+      "activities": [
+        {
+          "id": "PROC-PL-04-01",
+          "label": "DNS",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-04-02",
+          "label": "SSL",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-04-03",
+          "label": "reverse proxy",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-04-04",
+          "label": "backend",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-04-05",
+          "label": "frontend",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-04-06",
+          "label": "service runtime",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-PL-05",
+      "surface": "PL",
+      "label": "Raccordement publication",
+      "activities": [
+        {
+          "id": "PROC-PL-05-01",
+          "label": "Domaine repository",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-05-02",
+          "label": "domaine serveur",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-05-03",
+          "label": "mécanismes déploiement",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-05-04",
+          "label": "versions",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-05-05",
+          "label": "accès applicatif",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    },
+    {
+      "id": "PROC-PL-06",
+      "surface": "PL",
+      "label": "Maintenance",
+      "activities": [
+        {
+          "id": "PROC-PL-06-01",
+          "label": "HTTP HTTPS",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-06-02",
+          "label": "diagnostic erreurs",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-06-03",
+          "label": "configurations",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-06-04",
+          "label": "évolutions",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-06-05",
+          "label": "historique",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PROC-PL-06-06",
+          "label": "preuves et checkpoints",
+          "capability_binding": "DISCOVER_AND_VERIFY",
+          "default_effect": "READ_PREPARE",
+          "children": "recursive when required",
+          "status": "NOT_EVALUATED"
+        }
+      ],
+      "owner": "resolve native authority",
+      "dependency_rule": "actual native procedure and selected scope, not fixed order",
+      "process_state": "NOT_EVALUATED"
+    }
+  ],
+  "transversal_processes": [
+    {
+      "pair_ref": "PAIR-01",
+      "direction_refs": [
+        "PAIR-01-AB",
+        "PAIR-01-BA"
+      ],
+      "label": "Mémoire et conservation",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-02",
+      "direction_refs": [
+        "PAIR-02-AB",
+        "PAIR-02-BA"
+      ],
+      "label": "Exigences architecture développement",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-03",
+      "direction_refs": [
+        "PAIR-03-AB",
+        "PAIR-03-BA"
+      ],
+      "label": "Connexion et capacités",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-04",
+      "direction_refs": [
+        "PAIR-04-AB",
+        "PAIR-04-BA"
+      ],
+      "label": "Besoins infrastructure",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-05",
+      "direction_refs": [
+        "PAIR-05-AB",
+        "PAIR-05-BA"
+      ],
+      "label": "Destinations web",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-06",
+      "direction_refs": [
+        "PAIR-06-AB",
+        "PAIR-06-BA"
+      ],
+      "label": "Documentation et code",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-07",
+      "direction_refs": [
+        "PAIR-07-AB",
+        "PAIR-07-BA"
+      ],
+      "label": "Registres mandats preuves",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-08",
+      "direction_refs": [
+        "PAIR-08-AB",
+        "PAIR-08-BA"
+      ],
+      "label": "Documentation infrastructure",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-09",
+      "direction_refs": [
+        "PAIR-09-AB",
+        "PAIR-09-BA"
+      ],
+      "label": "Documentation hébergement",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-10",
+      "direction_refs": [
+        "PAIR-10-AB",
+        "PAIR-10-BA"
+      ],
+      "label": "Mappings et accès",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-11",
+      "direction_refs": [
+        "PAIR-11-AB",
+        "PAIR-11-BA"
+      ],
+      "label": "Build installation déploiement",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-12",
+      "direction_refs": [
+        "PAIR-12-AB",
+        "PAIR-12-BA"
+      ],
+      "label": "Domaine vhost routage",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-13",
+      "direction_refs": [
+        "PAIR-13-AB",
+        "PAIR-13-BA"
+      ],
+      "label": "Administration infrastructure",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-14",
+      "direction_refs": [
+        "PAIR-14-AB",
+        "PAIR-14-BA"
+      ],
+      "label": "Provisionnement web",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-15",
+      "direction_refs": [
+        "PAIR-15-AB",
+        "PAIR-15-BA"
+      ],
+      "label": "Services et routage",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-16",
+      "direction_refs": [
+        "PAIR-16-AB",
+        "PAIR-16-BA"
+      ],
+      "label": "Raccordement et exploitation applicative",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-17",
+      "direction_refs": [
+        "PAIR-17-AB",
+        "PAIR-17-BA"
+      ],
+      "label": "Raccordement et exploitation applicative",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-18",
+      "direction_refs": [
+        "PAIR-18-AB",
+        "PAIR-18-BA"
+      ],
+      "label": "Raccordement et exploitation applicative",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-19",
+      "direction_refs": [
+        "PAIR-19-AB",
+        "PAIR-19-BA"
+      ],
+      "label": "Raccordement et exploitation applicative",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-20",
+      "direction_refs": [
+        "PAIR-20-AB",
+        "PAIR-20-BA"
+      ],
+      "label": "Raccordement et exploitation applicative",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "pair_ref": "PAIR-21",
+      "direction_refs": [
+        "PAIR-21-AB",
+        "PAIR-21-BA"
+      ],
+      "label": "Raccordement et exploitation applicative",
+      "stages": [
+        "prepare_endpoints_and_dependencies",
+        "search_existing_binding",
+        "adopt_or_propose_missing",
+        "resolve_native_capabilities",
+        "authorize_effect_if_requested",
+        "verify_actual_relation",
+        "record_history_and_checkpoint"
+      ],
+      "state": "NOT_EVALUATED"
+    }
+  ],
+  "cycle": [
+    "identify",
+    "inventory",
+    "select_method",
+    "diagnose_delta",
+    "preconstruct",
+    "resolve_capabilities",
+    "constitute",
+    "configure",
+    "bind",
+    "qualify",
+    "capitalize_resume"
+  ],
+  "process_record_fields": [
+    "process_ref",
+    "root_ref",
+    "surface",
+    "resource_ref",
+    "parent_process_ref",
+    "child_refs",
+    "owner",
+    "method_ref",
+    "method_version",
+    "purpose",
+    "initial_state",
+    "desired_state",
+    "delta",
+    "parameters",
+    "required_parameters",
+    "optional_parameters",
+    "dependencies",
+    "capability_refs",
+    "contract_refs",
+    "effects",
+    "authorizations",
+    "steps",
+    "preview",
+    "validation",
+    "rollback",
+    "result_refs",
+    "identity_refs",
+    "relation_refs",
+    "event_refs",
+    "evidence_refs",
+    "source_revision",
+    "checkpoint",
+    "persistence_receipt",
+    "next_action"
+  ],
+  "recipes": [
+    {
+      "id": "GH-ADOPT",
+      "surface": "GH",
+      "label": "Adopter/paramétrer repository selon une technique",
+      "inputs": [
+        "repo native ID",
+        "root",
+        "native method and target version",
+        "exact HEAD",
+        "owner scope"
+      ],
+      "steps": [
+        "read entry authority and existing docs",
+        "resolve method compatibility",
+        "compare target with existing governance/code",
+        "prepare additive diff and preservation",
+        "resolve native permissions and workflow",
+        "apply only authorized delta",
+        "readback and validate"
+      ],
+      "expected_evidence": [
+        "native repo settings",
+        "method docs",
+        "existing CI/authority receipts"
+      ],
+      "default_effect": "READ_PREPARE",
+      "execution": "owner-native only after explicit mandate and actual authorization",
+      "capability_status": "NOT_EVALUATED"
+    },
+    {
+      "id": "GH-README",
+      "surface": "GH",
+      "label": "Rédiger ou compléter README",
+      "inputs": [
+        "purpose",
+        "existing README",
+        "architecture",
+        "source refs",
+        "HEAD"
+      ],
+      "steps": [
+        "read existing file and instructions",
+        "derive accurate content from sources",
+        "preserve existing details",
+        "draft diff",
+        "validate references",
+        "authorized persistence",
+        "readback"
+      ],
+      "expected_evidence": [
+        "file revision",
+        "diff",
+        "checks"
+      ],
+      "default_effect": "READ_PREPARE",
+      "execution": "owner-native only after explicit mandate and actual authorization",
+      "capability_status": "NOT_EVALUATED"
+    },
+    {
+      "id": "GH-APP",
+      "surface": "GH",
+      "label": "Préparer installation GitHub App",
+      "inputs": [
+        "App ID",
+        "installation owner",
+        "repo ID",
+        "requested permissions and events"
+      ],
+      "steps": [
+        "discover app and installed state",
+        "verify compatibility and actual permissions",
+        "prepare least privilege and target repo",
+        "use native owner consent/install if needed",
+        "verify installation and selected repos",
+        "test permitted event",
+        "record receipt"
+      ],
+      "expected_evidence": [
+        "installation identity",
+        "scope",
+        "native verification"
+      ],
+      "default_effect": "READ_PREPARE",
+      "execution": "owner-native only after explicit mandate and actual authorization",
+      "capability_status": "NOT_EVALUATED"
+    },
+    {
+      "id": "GH-CI",
+      "surface": "GH",
+      "label": "Configurer CI/CD",
+      "inputs": [
+        "native method",
+        "workflows",
+        "test/build commands",
+        "environments"
+      ],
+      "steps": [
+        "read existing workflows and protections",
+        "compare intended checks",
+        "prepare minimal change",
+        "qualify test/build paths",
+        "use native governed publication",
+        "verify exact SHA run and artifacts"
+      ],
+      "expected_evidence": [
+        "workflow revision",
+        "CI result",
+        "artifact identity"
+      ],
+      "default_effect": "READ_PREPARE",
+      "execution": "owner-native only after explicit mandate and actual authorization",
+      "capability_status": "NOT_EVALUATED"
+    },
+    {
+      "id": "PL-SUBDOMAIN",
+      "surface": "PL",
+      "label": "Créer et relier sous-domaine",
+      "inputs": [
+        "server",
+        "subscription",
+        "parent domain",
+        "label",
+        "document root",
+        "runtime target"
+      ],
+      "steps": [
+        "verify parent and owner",
+        "check existing/collision/availability",
+        "resolve preview contract",
+        "prepare provision and route",
+        "authorize separately",
+        "invoke native creation if exposed",
+        "readback DNS/vhost/TLS/route and HTTP separately",
+        "record mappings and receipt"
+      ],
+      "expected_evidence": [
+        "native domain ID",
+        "vhost",
+        "route",
+        "DNS/TLS/service evidence"
+      ],
+      "default_effect": "READ_PREPARE",
+      "execution": "owner-native only after explicit mandate and actual authorization",
+      "capability_status": "NOT_EVALUATED"
+    },
+    {
+      "id": "PL-SLUG",
+      "surface": "PL",
+      "label": "Préparer slug et routage",
+      "inputs": [
+        "base domain/application",
+        "path",
+        "service",
+        "environment"
+      ],
+      "steps": [
+        "read existing routes",
+        "check collisions and ownership",
+        "prepare route diff",
+        "verify authorization",
+        "apply native config if admitted",
+        "validate route/runtime",
+        "record history"
+      ],
+      "expected_evidence": [
+        "base/path binding",
+        "config revision",
+        "HTTP evidence"
+      ],
+      "default_effect": "READ_PREPARE",
+      "execution": "owner-native only after explicit mandate and actual authorization",
+      "capability_status": "NOT_EVALUATED"
+    },
+    {
+      "id": "CL-DEPLOY",
+      "surface": "CL",
+      "label": "Construire et déployer",
+      "inputs": [
+        "repo revision",
+        "artifact",
+        "server/environment",
+        "runtime",
+        "route",
+        "rollback"
+      ],
+      "steps": [
+        "resolve method and release",
+        "verify CI and exact artifact",
+        "verify target capacity and mapping",
+        "prepare rollout and rollback",
+        "native governed deploy if authorized",
+        "verify live version and health",
+        "persist proof and checkpoint"
+      ],
+      "expected_evidence": [
+        "SHA",
+        "artifact digest",
+        "deploy receipt",
+        "runtime evidence"
+      ],
+      "default_effect": "READ_PREPARE",
+      "execution": "owner-native only after explicit mandate and actual authorization",
+      "capability_status": "NOT_EVALUATED"
+    },
+    {
+      "id": "DR-CHKB",
+      "surface": "DR",
+      "label": "Constituer organisation documentaire",
+      "inputs": [
+        "root",
+        "account",
+        "authority folder",
+        "audience",
+        "revision"
+      ],
+      "steps": [
+        "search existing folders/docs/registers",
+        "map existing responsibilities",
+        "prepare missing structure",
+        "capture authorized original sources",
+        "prepare content and links",
+        "write only permitted delta with revision guard",
+        "readback and checkpoint"
+      ],
+      "expected_evidence": [
+        "folder IDs",
+        "document revisions",
+        "coverage"
+      ],
+      "default_effect": "READ_PREPARE",
+      "execution": "owner-native only after explicit mandate and actual authorization",
+      "capability_status": "NOT_EVALUATED"
+    },
+    {
+      "id": "CT-ORG",
+      "surface": "CT",
+      "label": "Organiser projet et conversations",
+      "inputs": [
+        "root",
+        "native project/conversation IDs",
+        "missions",
+        "instructions",
+        "source authority"
+      ],
+      "steps": [
+        "discover accessible native identities",
+        "recover history and relations",
+        "plan conversation hierarchy and contributions",
+        "adopt existing instructions",
+        "prepare missing structures",
+        "use supported owner mechanism only",
+        "verify membership and private persistence"
+      ],
+      "expected_evidence": [
+        "native IDs",
+        "instructions revision",
+        "membership evidence"
+      ],
+      "default_effect": "READ_PREPARE",
+      "execution": "owner-native only after explicit mandate and actual authorization",
+      "capability_status": "NOT_EVALUATED"
+    },
+    {
+      "id": "MC-GAP",
+      "surface": "MC",
+      "label": "Diagnostiquer et combler une capacité manquante",
+      "inputs": [
+        "operation",
+        "target types",
+        "contract/effects",
+        "provider",
+        "scope"
+      ],
+      "steps": [
+        "discover tools and read contracts",
+        "differentiate absent vs inaccessible vs unauthorized vs incompatible",
+        "compose existing compatible tools",
+        "rejoin existing supplier workstream",
+        "specify native extension only if gap proved",
+        "owner approval and canonical development gates",
+        "CI deploy catalogue client qualification",
+        "record delta"
+      ],
+      "expected_evidence": [
+        "contract revision",
+        "provider PR/commit/CI",
+        "runtime catalogue",
+        "client invocation evidence"
+      ],
+      "default_effect": "READ_PREPARE",
+      "execution": "owner-native only after explicit mandate and actual authorization",
+      "capability_status": "NOT_EVALUATED"
+    },
+    {
+      "id": "MC-BIND",
+      "surface": "MC",
+      "label": "Raccorder projet au registre MCP",
+      "inputs": [
+        "root",
+        "native owner/project record",
+        "repo",
+        "scope",
+        "mappings"
+      ],
+      "steps": [
+        "resolve registry and native continuity",
+        "preserve initial ID",
+        "verify existing mappings and owners",
+        "prepare delta",
+        "use native admitted registration",
+        "readback without new task queue",
+        "record evidence"
+      ],
+      "expected_evidence": [
+        "registry revision",
+        "mapping and receipt"
+      ],
+      "default_effect": "READ_PREPARE",
+      "execution": "owner-native only after explicit mandate and actual authorization",
+      "capability_status": "NOT_EVALUATED"
+    }
+  ],
+  "operation_states": [
+    "NOT_EVALUATED",
+    "PREPARED",
+    "EXISTING_VERIFIED",
+    "NEEDS_COMPLEMENT",
+    "NEEDS_CREATION",
+    "DEFERRED",
+    "EXCLUDED",
+    "BLOCKED",
+    "AUTHORIZED",
+    "EXECUTED",
+    "QUALIFIED"
+  ],
+  "capability_gap_states": [
+    "NOT_EVALUATED",
+    "DIRECT",
+    "COMPOSABLE",
+    "OWNER_MANUAL",
+    "UNAVAILABLE",
+    "UNAUTHORIZED",
+    "INCOMPATIBLE",
+    "MISSING_VERIFIED",
+    "BLOCKED"
+  ],
+  "methods": {
+    "CT": [
+      "autonomous conversation",
+      "project",
+      "multi-agent",
+      "ISA/SCCI"
+    ],
+    "DR": [
+      "autonomous folder",
+      "project folder",
+      "federated memory",
+      "multilevel"
+    ],
+    "GH": [
+      "native adoption",
+      "GRT",
+      "Loop Engineering",
+      "GitHub-first",
+      "autonomous factory",
+      "custom"
+    ],
+    "MC": [
+      "provider",
+      "consumer",
+      "governed binding",
+      "native continuity"
+    ],
+    "CL": [
+      "Node.js",
+      "Docker",
+      "PM2",
+      "distributed"
+    ],
+    "PL": [
+      "site",
+      "subdomain",
+      "slug",
+      "reverse proxy",
+      "frontend/backend"
+    ]
+  },
+  "method_rule": "Discover canonical method, version, entry, applicability and compatibility. Preserve native governance; no automatic GRT migration or PR for main-only project; methods may complement, not replace.",
+  "rules": [
+    "no implicit effect from selection",
+    "preparation differs from actual resource and actual configuration",
+    "no tool name is assumed callable",
+    "resolve actual contract per invocation",
+    "return evidence and knowledge even for failed operation",
+    "no duplicate orchestrator or task queue"
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0",
+  "nature": "GENERIC_ROOT_COORDINATE_BLUEPRINT_NOT_PROJECT_RECORD",
+  "contract": "ID_RACINE.md#9",
+  "root_gate_ref": "MATRICE_SYNTAXONOMIE.json#root_gate",
+  "pyramid_ref": "PYRAMIDE_RACINE.json",
+  "fields": [
+    {
+      "id": "ROOT-COORD-01",
+      "surface": "GH",
+      "key": "github_repository_url",
+      "label": "URL GitHub",
+      "branch_ref": "ROOT-BR-GH",
+      "value_type": "https_url",
+      "cardinality": "0..N",
+      "slot_required": true,
+      "value_required": "IF_APPLICABLE_AND_NEEDED_FOR_REQUESTED_EFFECT",
+      "qualifiers": "Repository ID, organisation/compte, visibilité, rôle du dépôt, branche et révision",
+      "discovery_sources": "GitRegistry, résolveurs natifs, références Drive/ChatGPT et GitHub propriétaire",
+      "verification": "URL exacte et repository ID attestés par GitHub ; les dépôts prévus n’ont pas d’ID natif fictif",
+      "question_if_essential_and_unrecoverable": "Quelle URL de repository GitHub faut-il adopter ou prévoir ?",
+      "default_effect": "READ"
+    },
+    {
+      "id": "ROOT-COORD-02",
+      "surface": "CL",
+      "key": "destination_server",
+      "label": "Serveur de destination",
+      "branch_ref": "ROOT-BR-CL",
+      "value_type": "server_reference",
+      "cardinality": "0..N",
+      "slot_required": true,
+      "value_required": "IF_APPLICABLE_AND_NEEDED_FOR_REQUESTED_EFFECT",
+      "qualifiers": "Server ID, fournisseur/compte, environnement, rôle, service ou répertoire cible",
+      "discovery_sources": "Mappings GitRegistry et inventaire cloud/MCP autorisé",
+      "verification": "Identité native du serveur, mapping du composant et environnement ; séparer serveur fournisseur MCP de serveur cible",
+      "question_if_essential_and_unrecoverable": "Quel serveur et environnement de destination faut-il retenir ?",
+      "default_effect": "READ"
+    },
+    {
+      "id": "ROOT-COORD-03",
+      "surface": "PL",
+      "key": "target_subdomain",
+      "label": "Sous-domaine cible",
+      "branch_ref": "ROOT-BR-PL",
+      "value_type": "fqdn",
+      "cardinality": "0..N",
+      "slot_required": true,
+      "value_required": "IF_APPLICABLE_AND_NEEDED_FOR_REQUESTED_EFFECT",
+      "qualifiers": "Instance Plesk, abonnement, domaine parent, vhost, cible runtime, environnement",
+      "discovery_sources": "Mappings domaine/serveur, inventaire Plesk et autorité d’hébergement",
+      "verification": "FQDN et instance/abonnement attestés ; DNS seul ne prouve pas rattachement au projet",
+      "question_if_essential_and_unrecoverable": "Quel sous-domaine cible faut-il utiliser ?",
+      "default_effect": "READ"
+    },
+    {
+      "id": "ROOT-COORD-04",
+      "surface": "PL",
+      "key": "target_slug",
+      "label": "Slug cible",
+      "branch_ref": "ROOT-BR-PL",
+      "value_type": "slug",
+      "cardinality": "0..N",
+      "slot_required": true,
+      "value_required": "IF_APPLICABLE_AND_NEEDED_FOR_REQUESTED_EFFECT",
+      "qualifiers": "Domaine ou application de base, règle de routage, chemin, service cible, environnement",
+      "discovery_sources": "Configurations de routage, architecture applicative et autorité Plesk/cloud",
+      "verification": "Slug et base attestés ensemble, route et cible observées si existantes ; un slug seul n’est pas une URL",
+      "question_if_essential_and_unrecoverable": "Quel slug et quelle application ou domaine de base faut-il retenir ?",
+      "default_effect": "READ"
+    },
+    {
+      "id": "ROOT-COORD-05",
+      "surface": "DR",
+      "key": "drive_subfolder_url",
+      "label": "URL du sous-dossier",
+      "branch_ref": "ROOT-BR-DR",
+      "value_type": "https_url",
+      "cardinality": "0..N",
+      "slot_required": true,
+      "value_required": "IF_APPLICABLE_AND_NEEDED_FOR_REQUESTED_EFFECT",
+      "qualifiers": "Folder ID, Drive ID, parent, fonction du sous-dossier, audience et droits",
+      "discovery_sources": "Registres PROJET/DOCUMENTS/SOURCES, journal de liaison et métadonnées Drive",
+      "verification": "File ID de type dossier, parents, audience, droits et révision ou reçu applicable",
+      "question_if_essential_and_unrecoverable": "Quel est le sous-dossier Drive privé à adopter ou préparer ?",
+      "default_effect": "READ"
+    },
+    {
+      "id": "ROOT-COORD-06",
+      "surface": "CT",
+      "key": "chatgpt_project_url",
+      "label": "URL projet ChatGPT",
+      "branch_ref": "ROOT-BR-CT",
+      "value_type": "https_url",
+      "cardinality": "0..N",
+      "slot_required": true,
+      "value_required": "IF_APPLICABLE_AND_NEEDED_FOR_REQUESTED_EFFECT",
+      "qualifiers": "Project ID natif, compte/espace, titre, sources et instructions accessibles",
+      "discovery_sources": "Contexte natif exposé, registres de liaison ISA/SCCI, références documentaires",
+      "verification": "Identité projet attestée par une source autorisée ; un lien ne démontre ni accès ni rattachement du fil",
+      "question_if_essential_and_unrecoverable": "Quel est le projet ChatGPT concerné ?",
+      "default_effect": "READ"
+    },
+    {
+      "id": "ROOT-COORD-07",
+      "surface": "CT",
+      "key": "chatgpt_conversation_url",
+      "label": "URL conversation",
+      "branch_ref": "ROOT-BR-CT",
+      "value_type": "https_url",
+      "cardinality": "0..N",
+      "slot_required": true,
+      "value_required": "IF_APPLICABLE_AND_NEEDED_FOR_REQUESTED_EFFECT",
+      "qualifiers": "UUID de conversation, Project ID éventuel, titre, filiation, frontière de collecte",
+      "discovery_sources": "Contexte natif exposé, journal de liaison, liens ou export autorisé",
+      "verification": "UUID et URL attestés, appartenance au projet si applicable ; ne pas inventer l’URL du fil courant",
+      "question_if_essential_and_unrecoverable": "Quel est le lien de la conversation à raccorder ?",
+      "default_effect": "READ"
+    },
+    {
+      "id": "ROOT-COORD-08",
+      "surface": "CT",
+      "key": "chatgpt_project_drive_url",
+      "label": "URL projet Drive",
+      "branch_ref": "ROOT-BR-DR",
+      "value_type": "https_url",
+      "cardinality": "0..N",
+      "slot_required": true,
+      "value_required": "IF_APPLICABLE_AND_NEEDED_FOR_REQUESTED_EFFECT",
+      "qualifiers": "Drive ID, dossier maître, Folder ID, autorité documentaire, audience, association au projet ChatGPT",
+      "discovery_sources": "Registre PROJET/RELATIONS, journal de liaison et métadonnées Drive",
+      "verification": "Racine documentaire et relation au projet vérifiées ; distincte du sous-dossier de travail",
+      "question_if_essential_and_unrecoverable": "Quel est le dossier général Drive du projet ?",
+      "default_effect": "READ"
+    },
+    {
+      "id": "ROOT-COORD-09",
+      "surface": "MC",
+      "key": "mcp_initial_project_registry_id",
+      "label": "ID registre projet initial MCP",
+      "branch_ref": "ROOT-BR-MC-OPS",
+      "value_type": "native_registry_reference",
+      "cardinality": "0..N",
+      "slot_required": true,
+      "value_required": "IF_APPLICABLE_AND_NEEDED_FOR_REQUESTED_EFFECT",
+      "qualifiers": "Instance MCP, registre propriétaire, type/namespace de l’ID, ProjectRecord, Project UID et Continuity ID associés, scope et état",
+      "discovery_sources": "GitRegistry, résolution projet, registres natifs de fédération et continuité après ping/réconciliation/inventaire",
+      "verification": "Enregistrement exact retrouvé dans le registre propriétaire avec scope et révision ; Project UID documentaire ou Task ID non équivalents sans preuve",
+      "question_if_essential_and_unrecoverable": "Quel est l’identifiant initial du registre projet MCP, si déjà constitué ?",
+      "default_effect": "READ"
+    }
+  ],
+  "record_fields": [
+    "coordinate_id",
+    "root_ref",
+    "slot_id",
+    "component_ref",
+    "environment_ref",
+    "authority_ref",
+    "authority_scope",
+    "role",
+    "applicability",
+    "planned_value",
+    "observed_value",
+    "native_identity_ref",
+    "qualification",
+    "source_ref",
+    "source_revision",
+    "observed_at",
+    "valid_from",
+    "valid_to",
+    "evidence_refs",
+    "access_boundary",
+    "mechanism_ref",
+    "relation_refs",
+    "supersedes_ref",
+    "checkpoint_ref",
+    "persistence_receipt_ref",
+    "next_action"
+  ],
+  "value_states": [
+    "UNRESOLVED",
+    "PLANNED",
+    "DECLARED",
+    "CANDIDATE",
+    "VERIFIED",
+    "CONFLICT",
+    "INACCESSIBLE",
+    "NOT_APPLICABLE",
+    "SUPERSEDED"
+  ],
+  "empty_instance": {
+    "root_ref": null,
+    "slots": [
+      {
+        "slot_id": "ROOT-COORD-01",
+        "applicability": "NOT_EVALUATED",
+        "entries": [],
+        "qualification": "UNRESOLVED"
+      },
+      {
+        "slot_id": "ROOT-COORD-02",
+        "applicability": "NOT_EVALUATED",
+        "entries": [],
+        "qualification": "UNRESOLVED"
+      },
+      {
+        "slot_id": "ROOT-COORD-03",
+        "applicability": "NOT_EVALUATED",
+        "entries": [],
+        "qualification": "UNRESOLVED"
+      },
+      {
+        "slot_id": "ROOT-COORD-04",
+        "applicability": "NOT_EVALUATED",
+        "entries": [],
+        "qualification": "UNRESOLVED"
+      },
+      {
+        "slot_id": "ROOT-COORD-05",
+        "applicability": "NOT_EVALUATED",
+        "entries": [],
+        "qualification": "UNRESOLVED"
+      },
+      {
+        "slot_id": "ROOT-COORD-06",
+        "applicability": "NOT_EVALUATED",
+        "entries": [],
+        "qualification": "UNRESOLVED"
+      },
+      {
+        "slot_id": "ROOT-COORD-07",
+        "applicability": "NOT_EVALUATED",
+        "entries": [],
+        "qualification": "UNRESOLVED"
+      },
+      {
+        "slot_id": "ROOT-COORD-08",
+        "applicability": "NOT_EVALUATED",
+        "entries": [],
+        "qualification": "UNRESOLVED"
+      },
+      {
+        "slot_id": "ROOT-COORD-09",
+        "applicability": "NOT_EVALUATED",
+        "entries": [],
+        "qualification": "UNRESOLVED"
+      }
+    ],
+    "nature": "UNBOUND_TEMPLATE_NOT_PERSISTED"
+  },
+  "cross_checks": [
+    {
+      "id": "COORD-LINK-01",
+      "pair_ref": "PAIR-02",
+      "rule": "ChatGPT project/conversation and GitHub repository: match project identity, component and scope; never infer from same name."
+    },
+    {
+      "id": "COORD-LINK-02",
+      "pair_ref": "PAIR-01",
+      "rule": "ChatGPT project/conversation, project Drive and subfolder: verify owner/audience, folder ancestry or documented cross-reference, and link-register evidence; preserve autonomous conversations."
+    },
+    {
+      "id": "COORD-LINK-03",
+      "pair_ref": "PAIR-11",
+      "rule": "GitHub repository and destination server: map component, environment, checkout/build and runtime independently; multiple targets allowed."
+    },
+    {
+      "id": "COORD-LINK-04",
+      "pair_ref": "PAIR-15",
+      "rule": "Server and Plesk: verify instance, subscription, FQDN or slug base and routing; no Plesk assumption for non-web service."
+    },
+    {
+      "id": "COORD-LINK-05",
+      "pair_ref": "PAIR-10",
+      "rule": "Initial MCP registry record, project identity and repository: resolve native record/UID/mappings; distinguish provider and target, initial and current versions."
+    },
+    {
+      "id": "COORD-LINK-06",
+      "pair_ref": "PAIR-13",
+      "rule": "MCP and destination server: verify mapping, scope and target; no access by identifier."
+    },
+    {
+      "id": "COORD-LINK-07",
+      "pair_ref": "PAIR-14",
+      "rule": "MCP and Plesk target: verify tool contract, instance and scope separately from existence of coordinate."
+    }
+  ],
+  "invariants": [
+    "nine_slots_always_prepared_values_conditional",
+    "no_fake_url_or_native_id",
+    "planned_and_observed_values_distinct",
+    "preserve_multiple_components_and_environments",
+    "subdomain_or_slug_or_both_if_applicable",
+    "slug_requires_base_reference",
+    "project_drive_and_subfolder_distinct_roles",
+    "initial_registry_ref_preserved_current_ref_versioned",
+    "no_implicit_creation_or_authority",
+    "no_secrets",
+    "no_question_if_recoverable",
+    "max_three_essential_questions_per_turn",
+    "never_overwrite_historical_targets",
+    "no_persistence_claim_without_receipt"
+  ],
+  "preparation_order": [
+    "resolve_root",
+    "adopt_existing_authorities",
+    "prepare_nine_slots",
+    "read_existing_coordinates_and_bindings",
+    "verify_and_reconcile_planned_observed",
+    "prepare_descendant_branches_and_relations",
+    "ask_only_essential_residual_questions",
+    "persist_authorized_delta_and_readback",
+    "checkpoint_per_coordinate_and_root"
+  ],
+  "preconstruction": {
+    "catalogue_ref": "CATALOGUE_GLOBAL.json",
+    "reverse_index": "root_index",
+    "selection_modes": [
+      "AUTO",
+      "EXISTING",
+      "NEW",
+      "LATER",
+      "NONE"
+    ],
+    "unselected_is_not_creation": true,
+    "missing_binding": "search then ask attach/prepare new/defer/exclude if needed"
+  }
+}

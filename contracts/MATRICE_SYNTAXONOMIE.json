@@ -1,0 +1,1729 @@
+{
+  "schema_version": "1.4",
+  "plugin_release": "0.1.14",
+  "nature": "GENERIC_TAXONOMY_NOT_OBSERVED_INVENTORY",
+  "historical_universes_preserved": true,
+  "primary_surfaces": [
+    "CT",
+    "DR",
+    "GH",
+    "MC",
+    "CL",
+    "PL"
+  ],
+  "complementary_surfaces": [
+    "AP"
+  ],
+  "dimensions": [
+    {
+      "id": "ID",
+      "label": "Identité et point d’entrée"
+    },
+    {
+      "id": "ORG",
+      "label": "Organisation et hiérarchie"
+    },
+    {
+      "id": "AUTH",
+      "label": "Autorités et sources de vérité"
+    },
+    {
+      "id": "RAW",
+      "label": "Originaux et données accessibles"
+    },
+    {
+      "id": "KNOW",
+      "label": "Connaissances et architecture"
+    },
+    {
+      "id": "WORK",
+      "label": "Travaux et coordination"
+    },
+    {
+      "id": "CAP",
+      "label": "Plugins, capacités et dépendances"
+    },
+    {
+      "id": "LINK",
+      "label": "Raccordements et identifiants de liaison"
+    },
+    {
+      "id": "ACCESS",
+      "label": "Accès, périmètres et permissions"
+    },
+    {
+      "id": "STATE",
+      "label": "Versions et état observé"
+    },
+    {
+      "id": "PERSIST",
+      "label": "Conservation, contrôles et preuves"
+    },
+    {
+      "id": "RESUME",
+      "label": "Continuité et point de reprise"
+    }
+  ],
+  "surfaces": [
+    {
+      "surface": "CT",
+      "historical_universe": "U01",
+      "name": "ChatGPT",
+      "primary": true,
+      "checks": [
+        {
+          "id": "SYN-CT-01",
+          "axis": "ID",
+          "label": "Identité et point d’entrée",
+          "expected_fields": "UUID conversation, URL, titre, Project ID éventuel",
+          "read_evidence": "Contexte exposé par le client, liens et journal de liaison",
+          "question_if_essential_and_unrecoverable": "Quel est le lien de la conversation ou du projet à capitaliser ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CT-02",
+          "axis": "ORG",
+          "label": "Organisation et hiérarchie",
+          "expected_fields": "Compte/espace, projet, conversations, branches, filiations",
+          "read_evidence": "Sources du projet et inventaire accessible",
+          "question_if_essential_and_unrecoverable": "Quel espace ou projet est concerné parmi les candidats ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CT-03",
+          "axis": "AUTH",
+          "label": "Autorités et sources de vérité",
+          "expected_fields": "Instructions accessibles, documents maîtres, propriétaire de continuité",
+          "read_evidence": "Instructions exposées et registre ISA/SCCI",
+          "question_if_essential_and_unrecoverable": "Quelle autorité documentaire déjà existante faut-il adopter ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CT-04",
+          "axis": "RAW",
+          "label": "Originaux et données accessibles",
+          "expected_fields": "Messages utilisateur, réponses finales, fichiers, occurrences et frontière de capture",
+          "read_evidence": "Historique accessible ou export explicitement autorisé",
+          "question_if_essential_and_unrecoverable": "Peux-tu fournir un export de ce fil si les originaux manquants sont indispensables ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CT-05",
+          "axis": "KNOW",
+          "label": "Connaissances et architecture",
+          "expected_fields": "Intentions, décisions, exigences, connaissances, sommaire directeur",
+          "read_evidence": "Messages et livre-mémoire existants",
+          "question_if_essential_and_unrecoverable": "Quelle source de conception manque au périmètre ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CT-06",
+          "axis": "WORK",
+          "label": "Travaux et coordination",
+          "expected_fields": "Contributions, missions, chantiers, responsabilités, passations",
+          "read_evidence": "Journaux de liaison, références de tâches",
+          "question_if_essential_and_unrecoverable": "Quelle mission faut-il distinguer si plusieurs sont possibles ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CT-07",
+          "axis": "CAP",
+          "label": "Plugins, capacités et dépendances",
+          "expected_fields": "Plugins/Skills, apps MCP, connecteurs, agents et disponibilité",
+          "read_evidence": "Catalogue client et contrats réellement exposés",
+          "question_if_essential_and_unrecoverable": "Quel connecteur autorisé souhaites-tu utiliser si aucun ne permet la collecte nécessaire ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CT-08",
+          "axis": "LINK",
+          "label": "Raccordements et identifiants de liaison",
+          "expected_fields": "UUID vers dossier/doc, repo, projet MCP, application, Continuity ID",
+          "read_evidence": "Liens explicites, registres de correspondance et preuves",
+          "question_if_essential_and_unrecoverable": "Quel rattachement existant est le bon parmi les candidats documentés ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CT-09",
+          "axis": "ACCESS",
+          "label": "Accès, périmètres et permissions",
+          "expected_fields": "Audience, sources accessibles, compte, consentement export entier",
+          "read_evidence": "Permissions et contexte client observés",
+          "question_if_essential_and_unrecoverable": "Autorises-tu la copie de l’export entier dans la destination privée identifiée ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CT-10",
+          "axis": "STATE",
+          "label": "Versions et état observé",
+          "expected_fields": "Version des instructions, dernier message collecté, révision des contributions",
+          "read_evidence": "Locateurs disponibles et checkpoint",
+          "question_if_essential_and_unrecoverable": "Quel point de reprise connu dois-je adopter si aucun n’est retrouvé ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CT-11",
+          "axis": "PERSIST",
+          "label": "Conservation, contrôles et preuves",
+          "expected_fields": "Destination privée, journal, reçu, révision et relecture",
+          "read_evidence": "Autorité documentaire et résultat d’écriture admissible",
+          "question_if_essential_and_unrecoverable": "Où conserver les originaux si aucune autorité privée existante n’est résolue ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CT-12",
+          "axis": "RESUME",
+          "label": "Continuité et point de reprise",
+          "expected_fields": "Continuity ID, checkpoint, prochain delta, couverture, ACK",
+          "read_evidence": "Registres de continuité et preuve de reprise",
+          "question_if_essential_and_unrecoverable": "Quel identifiant de continuité existant dois-je utiliser si plusieurs sont plausibles ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "surface": "DR",
+      "historical_universe": "U02",
+      "name": "Google Drive",
+      "primary": true,
+      "checks": [
+        {
+          "id": "SYN-DR-01",
+          "axis": "ID",
+          "label": "Identité et point d’entrée",
+          "expected_fields": "Compte/Drive ID, dossier, Document ID, URL",
+          "read_evidence": "Métadonnées du connecteur et références exactes",
+          "question_if_essential_and_unrecoverable": "Quel Drive ou dossier déjà existant correspond au projet ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-DR-02",
+          "axis": "ORG",
+          "label": "Organisation et hiérarchie",
+          "expected_fields": "Dossiers, sous-dossiers, documents, sections, feuilles et registres",
+          "read_evidence": "Inventaire paginé des ressources autorisées",
+          "question_if_essential_and_unrecoverable": "Quel dossier propriétaire faut-il retenir parmi les candidats ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-DR-03",
+          "axis": "AUTH",
+          "label": "Autorités et sources de vérité",
+          "expected_fields": "Document maître, journal, matrice, registre et responsable",
+          "read_evidence": "Manifestes, START_HERE, index et révisions",
+          "question_if_essential_and_unrecoverable": "Quel document est l’autorité active si les sources se contredisent ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-DR-04",
+          "axis": "RAW",
+          "label": "Originaux et données accessibles",
+          "expected_fields": "Contenus natifs, exports, pièces jointes, versions accessibles",
+          "read_evidence": "Lectures natives avec locateurs, fichiers fournis",
+          "question_if_essential_and_unrecoverable": "Peux-tu fournir la pièce manquante si elle n’est pas accessible ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-DR-05",
+          "axis": "KNOW",
+          "label": "Connaissances et architecture",
+          "expected_fields": "Connaissances, spécifications, décisions, architectures, CHKB",
+          "read_evidence": "Documents et sections relus",
+          "question_if_essential_and_unrecoverable": "Quelle spécification active fait foi si aucune preuve ne permet de trancher ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-DR-06",
+          "axis": "WORK",
+          "label": "Travaux et coordination",
+          "expected_fields": "Contributions, mandats, tâches, reçus, responsables",
+          "read_evidence": "Registres et journaux existants",
+          "question_if_essential_and_unrecoverable": "Quel périmètre de coordination documentaire est attendu ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-DR-07",
+          "axis": "CAP",
+          "label": "Plugins, capacités et dépendances",
+          "expected_fields": "Connecteur, Docs/Sheets/Drive API, extensions, limites et contrats",
+          "read_evidence": "Capacités réellement exposées et résultats",
+          "question_if_essential_and_unrecoverable": "Quel accès documentaire autorisé est disponible pour le support manquant ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-DR-08",
+          "axis": "LINK",
+          "label": "Raccordements et identifiants de liaison",
+          "expected_fields": "Liens vers UUID, repository, Continuity ID, preuve serveur",
+          "read_evidence": "Registres, hyperlinks et provenance",
+          "question_if_essential_and_unrecoverable": "Quel lien source est exact si les candidats sont ambigus ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-DR-09",
+          "axis": "ACCESS",
+          "label": "Accès, périmètres et permissions",
+          "expected_fields": "Compte connecté, audience, droits par objet, autorité d’écriture",
+          "read_evidence": "Permissions, manifeste et scope observés",
+          "question_if_essential_and_unrecoverable": "Autorises-tu l’écriture dans cette autorité privée précise si elle n’est pas déjà mandatée ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-DR-10",
+          "axis": "STATE",
+          "label": "Versions et état observé",
+          "expected_fields": "Révision native, version active, historique et fraîcheur",
+          "read_evidence": "Révisions et lectures datées",
+          "question_if_essential_and_unrecoverable": "Quelle version faut-il traiter si le document actif n’est pas déterminable ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-DR-11",
+          "axis": "PERSIST",
+          "label": "Conservation, contrôles et preuves",
+          "expected_fields": "CAS, idempotence, reçu, relecture, confidentialité et quota",
+          "read_evidence": "Contrôle de révision et preuve de persistance",
+          "question_if_essential_and_unrecoverable": "Quelle destination privée adopter si aucune autorité admissible n’existe ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-DR-12",
+          "axis": "RESUME",
+          "label": "Continuité et point de reprise",
+          "expected_fields": "Checkpoint documentaire, curseur, ACK, lacunes, file commune",
+          "read_evidence": "Journal, matrice et reçus confirmés",
+          "question_if_essential_and_unrecoverable": "Quel dernier reçu ou checkpoint externe peux-tu fournir si inaccessible ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "surface": "GH",
+      "historical_universe": "U03",
+      "name": "GitHub",
+      "primary": true,
+      "checks": [
+        {
+          "id": "SYN-GH-01",
+          "axis": "ID",
+          "label": "Identité et point d’entrée",
+          "expected_fields": "Compte, org, repository ID, full_name, URL, Project ID éventuel",
+          "read_evidence": "Métadonnées GitHub et mapping natif",
+          "question_if_essential_and_unrecoverable": "Quel repository exact correspond au projet ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-GH-02",
+          "axis": "ORG",
+          "label": "Organisation et hiérarchie",
+          "expected_fields": "Repositories, branches, arborescence, modules, Projects, issues, PR",
+          "read_evidence": "Arbres et métadonnées à révision épinglée",
+          "question_if_essential_and_unrecoverable": "Quel dépôt propriétaire retenir si plusieurs candidats non résolus ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-GH-03",
+          "axis": "AUTH",
+          "label": "Autorités et sources de vérité",
+          "expected_fields": "AGENTS, SOURCE_OF_TRUTH, SUIVI, instructions, protections",
+          "read_evidence": "Fichiers canoniques à SHA exact",
+          "question_if_essential_and_unrecoverable": "Quelle autorité active choisir si contradiction non résolue ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-GH-04",
+          "axis": "RAW",
+          "label": "Originaux et données accessibles",
+          "expected_fields": "Code, documents, historiques, commits et artefacts accessibles",
+          "read_evidence": "Blobs et historiques autorisés",
+          "question_if_essential_and_unrecoverable": "Peux-tu fournir la source technique inaccessible nécessaire ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-GH-05",
+          "axis": "KNOW",
+          "label": "Connaissances et architecture",
+          "expected_fields": "Architecture fonctionnelle/logicielle, symboles, API, dépendances",
+          "read_evidence": "Code, manifests, cartographie et tests",
+          "question_if_essential_and_unrecoverable": "Quelle architecture cible doit être distinguée de l’existant ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-GH-06",
+          "axis": "WORK",
+          "label": "Travaux et coordination",
+          "expected_fields": "Chantiers, issues, branches propriétaires, PR, CI, responsabilités",
+          "read_evidence": "Registres de travaux et état GitHub",
+          "question_if_essential_and_unrecoverable": "Quel chantier existant est propriétaire de la modification ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-GH-07",
+          "axis": "CAP",
+          "label": "Plugins, capacités et dépendances",
+          "expected_fields": "GitHub Apps, installations, Actions, webhooks, API, packages",
+          "read_evidence": "Inventaire autorisé, contrats, preuves installation",
+          "question_if_essential_and_unrecoverable": "Quelle installation autorisée correspond au dépôt si elle reste ambiguë ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-GH-08",
+          "axis": "LINK",
+          "label": "Raccordements et identifiants de liaison",
+          "expected_fields": "Mapping projet/repo/hôte, build/deploy et références documentaires",
+          "read_evidence": "GitRegistry, workflows et sources exactes",
+          "question_if_essential_and_unrecoverable": "Quel mapping existant relie ce repo à son environnement ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-GH-09",
+          "axis": "ACCESS",
+          "label": "Accès, périmètres et permissions",
+          "expected_fields": "Compte, droits, visibilité, protections, branche et scope",
+          "read_evidence": "Métadonnées d’accès et gouvernance native",
+          "question_if_essential_and_unrecoverable": "Quel mandat d’écriture est autorisé pour le périmètre exact ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-GH-10",
+          "axis": "STATE",
+          "label": "Versions et état observé",
+          "expected_fields": "SHA, branche, tag, build, release, version et CI",
+          "read_evidence": "GitHub exact SHA et preuves CI",
+          "question_if_essential_and_unrecoverable": "Quelle révision cible faut-il examiner si la demande n’est pas résoluble ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-GH-11",
+          "axis": "PERSIST",
+          "label": "Conservation, contrôles et preuves",
+          "expected_fields": "Docs techniques admissibles, PR/revue, reçu et preuves",
+          "read_evidence": "Autorité propriétaire, commits et contrôles",
+          "question_if_essential_and_unrecoverable": "Quel support privé utiliser pour les éléments non publiables ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-GH-12",
+          "axis": "RESUME",
+          "label": "Continuité et point de reprise",
+          "expected_fields": "Continuity ID, SUIVI, checkpoint, tâches, état déploiement",
+          "read_evidence": "Résolveur natif et documentation",
+          "question_if_essential_and_unrecoverable": "Quel checkpoint vérifié manque pour la reprise demandée ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "surface": "MC",
+      "historical_universe": "U04",
+      "name": "MCP serveur",
+      "primary": true,
+      "checks": [
+        {
+          "id": "SYN-MC-01",
+          "axis": "ID",
+          "label": "Identité et point d’entrée",
+          "expected_fields": "Projet fournisseur, App ID, instance, endpoint, transport",
+          "read_evidence": "Découverte client, ping et contexte natif autorisés",
+          "question_if_essential_and_unrecoverable": "Quelle instance MCP est concernée si plusieurs sont plausibles ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-MC-02",
+          "axis": "ORG",
+          "label": "Organisation et hiérarchie",
+          "expected_fields": "Modules, catalogue, outils, ressources, prompts, sessions et scopes",
+          "read_evidence": "Inventaire natif et cartographie à révision",
+          "question_if_essential_and_unrecoverable": "Quel fournisseur faut-il retenir en cas de collision d’identités ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-MC-03",
+          "axis": "AUTH",
+          "label": "Autorités et sources de vérité",
+          "expected_fields": "Code propriétaire, règles d’admission, registre et source de vérité",
+          "read_evidence": "Instructions natives, repo fournisseur et manifeste",
+          "question_if_essential_and_unrecoverable": "Quelle autorité propriétaire manque pour résoudre ce conflit ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-MC-04",
+          "axis": "RAW",
+          "label": "Originaux et données accessibles",
+          "expected_fields": "Contrats, résultats admissibles, journaux assainis, reçus",
+          "read_evidence": "Catalogue, sessions et résultats réels",
+          "question_if_essential_and_unrecoverable": "Peux-tu fournir le reçu accessible manquant sans secret ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-MC-05",
+          "axis": "KNOW",
+          "label": "Connaissances et architecture",
+          "expected_fields": "Architecture fournisseur, fonctions, contrats et dépendances",
+          "read_evidence": "Code et catalogue réellement exposés",
+          "question_if_essential_and_unrecoverable": "Quelle fonction est visée si plusieurs outils ont des effets différents ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-MC-06",
+          "axis": "WORK",
+          "label": "Travaux et coordination",
+          "expected_fields": "Mandats, sessions, Task Queue, verrous, acteurs, workstream",
+          "read_evidence": "Contexte gouverné et résolveur de continuité",
+          "question_if_essential_and_unrecoverable": "Quel mandat existant est applicable si la découverte ne le résout pas ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-MC-07",
+          "axis": "CAP",
+          "label": "Plugins, capacités et dépendances",
+          "expected_fields": "Outil, schéma, effet, version, fournisseur, consommateur, invocabilité",
+          "read_evidence": "Catalogue et test client admissible",
+          "question_if_essential_and_unrecoverable": "Quel accès client autorisé utiliser si la capacité est indisponible ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-MC-08",
+          "axis": "LINK",
+          "label": "Raccordements et identifiants de liaison",
+          "expected_fields": "App–serveur–transport–session, mapping repo/hôte/domaine",
+          "read_evidence": "Bindings natifs, GitRegistry et preuves",
+          "question_if_essential_and_unrecoverable": "Quel scope cible exact faut-il retenir si ambigu ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-MC-09",
+          "axis": "ACCESS",
+          "label": "Accès, périmètres et permissions",
+          "expected_fields": "Scope, admission, autorisation distincte, méthode E1/E2",
+          "read_evidence": "Préflight et gouvernance native",
+          "question_if_essential_and_unrecoverable": "Autorises-tu le parcours propriétaire précis si une décision est requise ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-MC-10",
+          "axis": "STATE",
+          "label": "Versions et état observé",
+          "expected_fields": "SHA source, runtime, Live State, catalogue, app et client",
+          "read_evidence": "Ping/réconciliation/inventaire, preuve client",
+          "question_if_essential_and_unrecoverable": "Quelle version attendue doit être qualifiée si non définie ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-MC-11",
+          "axis": "PERSIST",
+          "label": "Conservation, contrôles et preuves",
+          "expected_fields": "Journal, résultat, reçu, checkpoint et relecture",
+          "read_evidence": "Stores natifs et preuve de persistance",
+          "question_if_essential_and_unrecoverable": "Quel support propriétaire autorisé reçoit les preuves manquantes ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-MC-12",
+          "axis": "RESUME",
+          "label": "Continuité et point de reprise",
+          "expected_fields": "Continuity ID, session, tâche, checkpoint, blocages",
+          "read_evidence": "mcp_rejoin_continuity et historique accessible",
+          "question_if_essential_and_unrecoverable": "Quel Continuity ID natif ou mandat propriétaire faut-il adopter ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "surface": "CL",
+      "historical_universe": "U05",
+      "name": "Serveur cloud",
+      "primary": true,
+      "checks": [
+        {
+          "id": "SYN-CL-01",
+          "axis": "ID",
+          "label": "Identité et point d’entrée",
+          "expected_fields": "Fournisseur, Server ID, hôte, environnement, rôle",
+          "read_evidence": "Inventaire cloud/MCP autorisé",
+          "question_if_essential_and_unrecoverable": "Quel serveur ou environnement est réellement visé ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CL-02",
+          "axis": "ORG",
+          "label": "Organisation et hiérarchie",
+          "expected_fields": "OS, répertoires, checkouts, volumes, processus, services",
+          "read_evidence": "Inventaires bornés et mappings propriétaires",
+          "question_if_essential_and_unrecoverable": "Quel composant cible est concerné si plusieurs coexistent ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CL-03",
+          "axis": "AUTH",
+          "label": "Autorités et sources de vérité",
+          "expected_fields": "Autorité infrastructure, pipeline, procédure et responsable",
+          "read_evidence": "Runbooks et inventaire propriétaire",
+          "question_if_essential_and_unrecoverable": "Quelle procédure propriétaire fait foi si divergente ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CL-04",
+          "axis": "RAW",
+          "label": "Originaux et données accessibles",
+          "expected_fields": "Configurations non secrètes, logs assainis, inventaires, preuves",
+          "read_evidence": "Lectures autorisées et filtrées",
+          "question_if_essential_and_unrecoverable": "Quelle preuve d’état manquante peux-tu fournir sans secret ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CL-05",
+          "axis": "KNOW",
+          "label": "Connaissances et architecture",
+          "expected_fields": "Architecture système, conteneurs, données, réseau et dépendances",
+          "read_evidence": "Manifestes, inventaire runtime et configuration admissible",
+          "question_if_essential_and_unrecoverable": "Quelle architecture cible est retenue si plusieurs versions documentées ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CL-06",
+          "axis": "WORK",
+          "label": "Travaux et coordination",
+          "expected_fields": "Maintenance, déploiements, incidents, responsables, sauvegardes",
+          "read_evidence": "Journaux et reçus techniques",
+          "question_if_essential_and_unrecoverable": "Quel chantier possède l’intervention demandée ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CL-07",
+          "axis": "CAP",
+          "label": "Plugins, capacités et dépendances",
+          "expected_fields": "SSH/API cloud, Docker, PM2, agents, monitoring, outils MCP",
+          "read_evidence": "Capacités et inventaires réels",
+          "question_if_essential_and_unrecoverable": "Quel mécanisme d’accès autorisé est disponible pour l’observation requise ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CL-08",
+          "axis": "LINK",
+          "label": "Raccordements et identifiants de liaison",
+          "expected_fields": "Repo/SHA, checkout, build, instance, Plesk, domaine et application",
+          "read_evidence": "Mappings et provenance d’artefact/routage",
+          "question_if_essential_and_unrecoverable": "Quel mapping serveur–application est le bon si non résolu ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CL-09",
+          "axis": "ACCESS",
+          "label": "Accès, périmètres et permissions",
+          "expected_fields": "Identité serveur, environnement, scope, droits, classification",
+          "read_evidence": "Contrats et autorisations propriétaires",
+          "question_if_essential_and_unrecoverable": "Quel périmètre d’observation ou d’intervention est autorisé ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CL-10",
+          "axis": "STATE",
+          "label": "Versions et état observé",
+          "expected_fields": "SHA checkout, digest image, version service, santé, date",
+          "read_evidence": "Observation runtime distincte du code",
+          "question_if_essential_and_unrecoverable": "Quelle version attendue doit être comparée si non précisée ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CL-11",
+          "axis": "PERSIST",
+          "label": "Conservation, contrôles et preuves",
+          "expected_fields": "Reçus de déploiement, logs minimisés, sauvegarde et preuve",
+          "read_evidence": "Pipeline, registre et relecture autorisée",
+          "question_if_essential_and_unrecoverable": "Quelle autorité privée reçoit les preuves d’infrastructure ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-CL-12",
+          "axis": "RESUME",
+          "label": "Continuité et point de reprise",
+          "expected_fields": "Checkpoint déploiement, rollback, incident et reprise",
+          "read_evidence": "Historique de déploiement et reçu natif",
+          "question_if_essential_and_unrecoverable": "Quel reçu de déploiement manquant peux-tu référencer ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "surface": "PL",
+      "historical_universe": "U05",
+      "name": "Plesk",
+      "primary": true,
+      "checks": [
+        {
+          "id": "SYN-PL-01",
+          "axis": "ID",
+          "label": "Identité et point d’entrée",
+          "expected_fields": "Instance Plesk, Server ID, abonnement, domaine",
+          "read_evidence": "Inventaire Plesk/MCP autorisé",
+          "question_if_essential_and_unrecoverable": "Quel domaine ou abonnement exact est concerné ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-PL-02",
+          "axis": "ORG",
+          "label": "Organisation et hiérarchie",
+          "expected_fields": "Domaines, sous-domaines, vhosts, document roots et utilisateurs",
+          "read_evidence": "Inventaire des objets d’hébergement",
+          "question_if_essential_and_unrecoverable": "Quel vhost est concerné parmi les candidats ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-PL-03",
+          "axis": "AUTH",
+          "label": "Autorités et sources de vérité",
+          "expected_fields": "Autorité hébergement, runbook, propriétaire configuration",
+          "read_evidence": "Configuration et documentation propriétaire",
+          "question_if_essential_and_unrecoverable": "Quelle autorité d’hébergement active faut-il retenir ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-PL-04",
+          "axis": "RAW",
+          "label": "Originaux et données accessibles",
+          "expected_fields": "Configurations assainies, inventaires, logs et certificats publics",
+          "read_evidence": "Lectures bornées, sans clés privées",
+          "question_if_essential_and_unrecoverable": "Quelle preuve de configuration non sensible manque ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-PL-05",
+          "axis": "KNOW",
+          "label": "Connaissances et architecture",
+          "expected_fields": "Routage, proxy, DNS, répertoires, services et application",
+          "read_evidence": "Configuration et observation du service cible",
+          "question_if_essential_and_unrecoverable": "Quel routage cible est prévu si non résolu ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-PL-06",
+          "axis": "WORK",
+          "label": "Travaux et coordination",
+          "expected_fields": "Provisionnement, maintenance, tâches et incidents",
+          "read_evidence": "Journaux de changements et reçus",
+          "question_if_essential_and_unrecoverable": "Quel mandat propriétaire couvre la modification demandée ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-PL-07",
+          "axis": "CAP",
+          "label": "Plugins, capacités et dépendances",
+          "expected_fields": "Extensions, Git, API/CLI, outils MCP et dépendances",
+          "read_evidence": "Catalogue des extensions et contrats autorisés",
+          "question_if_essential_and_unrecoverable": "Quel outil autorisé permet d’observer la configuration manquante ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-PL-08",
+          "axis": "LINK",
+          "label": "Raccordements et identifiants de liaison",
+          "expected_fields": "Domaine–vhost–document root–service–repo, instance cloud",
+          "read_evidence": "Mappings, configuration et preuves runtime",
+          "question_if_essential_and_unrecoverable": "Quel service cible est réellement associé au domaine ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-PL-09",
+          "axis": "ACCESS",
+          "label": "Accès, périmètres et permissions",
+          "expected_fields": "Instance, abonnement, rôle, scope et permissions",
+          "read_evidence": "Accès et préflight propriétaires",
+          "question_if_essential_and_unrecoverable": "Quel périmètre d’hébergement est autorisé ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-PL-10",
+          "axis": "STATE",
+          "label": "Versions et état observé",
+          "expected_fields": "Révision de config, état du routage, version extension, fraîcheur",
+          "read_evidence": "Observation datée et preuve de route",
+          "question_if_essential_and_unrecoverable": "Quelle configuration attendue est à comparer ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-PL-11",
+          "axis": "PERSIST",
+          "label": "Conservation, contrôles et preuves",
+          "expected_fields": "Reçu configuration, historique, sauvegarde et relecture",
+          "read_evidence": "Autorités Plesk et preuves privées",
+          "question_if_essential_and_unrecoverable": "Quelle destination privée reçoit ces preuves ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-PL-12",
+          "axis": "RESUME",
+          "label": "Continuité et point de reprise",
+          "expected_fields": "Checkpoint hébergement, dernier changement, reprise/rollback",
+          "read_evidence": "Journal et référence de déploiement",
+          "question_if_essential_and_unrecoverable": "Quel point de reprise d’hébergement manque ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "surface": "AP",
+      "historical_universe": "U06",
+      "name": "Application web",
+      "primary": false,
+      "checks": [
+        {
+          "id": "SYN-AP-01",
+          "axis": "ID",
+          "label": "Identité et point d’entrée",
+          "expected_fields": "Produit, instance, URL, environnement et identité métier",
+          "read_evidence": "Références projet, runtime et domaine observés",
+          "question_if_essential_and_unrecoverable": "Quelle application ou URL est concernée ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-AP-02",
+          "axis": "ORG",
+          "label": "Organisation et hiérarchie",
+          "expected_fields": "Modules, parcours, interfaces, API, services et composants",
+          "read_evidence": "Architecture fonctionnelle et tests accessibles",
+          "question_if_essential_and_unrecoverable": "Quelle instance ou composant doit être distingué ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-AP-03",
+          "axis": "AUTH",
+          "label": "Autorités et sources de vérité",
+          "expected_fields": "Spécification, repo, autorité runtime, responsable",
+          "read_evidence": "Sources documentaires et techniques",
+          "question_if_essential_and_unrecoverable": "Quelle spécification fait foi si conflit non résolu ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-AP-04",
+          "axis": "RAW",
+          "label": "Originaux et données accessibles",
+          "expected_fields": "Données et observations autorisées, résultats de tests, incidents",
+          "read_evidence": "Tests non destructifs et preuves minimisées",
+          "question_if_essential_and_unrecoverable": "Quelle preuve fonctionnelle autorisée manque ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-AP-05",
+          "axis": "KNOW",
+          "label": "Connaissances et architecture",
+          "expected_fields": "Fonctionnalités, exigences, architectures, dépendances",
+          "read_evidence": "Spécifications, code et observation",
+          "question_if_essential_and_unrecoverable": "Quelle fonctionnalité précise est visée ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-AP-06",
+          "axis": "WORK",
+          "label": "Travaux et coordination",
+          "expected_fields": "Travaux, releases, incidents, responsables et tâches",
+          "read_evidence": "Chantiers et journaux propriétaires",
+          "question_if_essential_and_unrecoverable": "Quel chantier possède cette évolution ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-AP-07",
+          "axis": "CAP",
+          "label": "Plugins, capacités et dépendances",
+          "expected_fields": "API, plugins applicatifs, services, capacités fournies/consommées",
+          "read_evidence": "Contrats, manifests et catalogue observé",
+          "question_if_essential_and_unrecoverable": "Quel accès autorisé permet la qualification nécessaire ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-AP-08",
+          "axis": "LINK",
+          "label": "Raccordements et identifiants de liaison",
+          "expected_fields": "Repo, build, service, hôte, vhost et exigences",
+          "read_evidence": "Chaîne attestée code–runtime–fonction",
+          "question_if_essential_and_unrecoverable": "Quel mapping de déploiement exact faut-il retenir ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-AP-09",
+          "axis": "ACCESS",
+          "label": "Accès, périmètres et permissions",
+          "expected_fields": "Environnement, compte, autorisations, effets de test",
+          "read_evidence": "Contrats et droits propres à l’application",
+          "question_if_essential_and_unrecoverable": "Quel scénario de test avec effet est explicitement autorisé ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-AP-10",
+          "axis": "STATE",
+          "label": "Versions et état observé",
+          "expected_fields": "Version active, disponibilité, résultat fonctionnel",
+          "read_evidence": "Observation runtime et recette datée",
+          "question_if_essential_and_unrecoverable": "Quelle version attendue faut-il qualifier ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-AP-11",
+          "axis": "PERSIST",
+          "label": "Conservation, contrôles et preuves",
+          "expected_fields": "Preuves de recette, reçus, historique et persistance",
+          "read_evidence": "Résultat de test, source et registre privé",
+          "question_if_essential_and_unrecoverable": "Quelle autorité reçoit les preuves fonctionnelles ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "SYN-AP-12",
+          "axis": "RESUME",
+          "label": "Continuité et point de reprise",
+          "expected_fields": "Checkpoint, état des fonctionnalités, incidents et reprise",
+          "read_evidence": "Historique, tâches et preuves de continuité",
+          "question_if_essential_and_unrecoverable": "Quel dernier checkpoint de recette est disponible ?",
+          "default_effect": "READ",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "pair": "PAIR-01",
+      "primary": true,
+      "source": "CT",
+      "target": "DR",
+      "reference": "COUPLES_UNIVERS.md#PAIR-01",
+      "prerequisites": "UUID conversation/projet, Drive ID/dossier/document, compte, rôle documentaire, révision, audience",
+      "mechanisms_to_discover": "Connecteur Drive/Docs et ISA/SCCI, export autorisé ; aucun accès natif intégral présumé",
+      "coordination": "Vérifier identité et destination ; lire révision ; extraire et classer ; rapprocher le journal ; écriture CAS si admise ; relire et rattacher reçu ; retour du point de reprise",
+      "guardrails": "Ne pas confondre lien privé et accès ; capture finale non disponible = lacune ; gérer 429 via file propriétaire, aucun curseur avancé sans reçu",
+      "register_candidates": "CONVERSATIONS / SOURCES / DOCUMENTS / UNITES / CHECKPOINTS",
+      "evidence": "UUID et locateurs des occurrences, révision avant/après, reçu et contenu relu, lacunes de capture",
+      "directions": [
+        {
+          "id": "PAIR-01-AB",
+          "source": "CT",
+          "target": "DR",
+          "mission": "Conserver originaux accessibles, intentions, décisions, unités, sommaire et contributions dans les autorités privées admises",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-01-BA",
+          "source": "DR",
+          "target": "CT",
+          "mission": "Retrouver documents maîtres, registre de liaison, connaissances, décisions, travaux et checkpoints pour reprendre le fil",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-02",
+      "primary": true,
+      "source": "CT",
+      "target": "GH",
+      "reference": "COUPLES_UNIVERS.md#PAIR-02",
+      "prerequisites": "Projet/UUID, repository ID, SHA, scope, branche propriétaire, exigence/chantier, instructions",
+      "mechanisms_to_discover": "Connecteur GitHub ou MCP autorisé, WUO ; GitHub-first, E1/E2 si applicables",
+      "coordination": "Résoudre repo et mandat ; relire règles et état exact ; relier exigence au code ; adopter tâche/PR ; si modification admise suivre CI/revue ; capitaliser preuves sans publier les originaux privés",
+      "guardrails": "Ne pas déduire repository d’un nom ; distinguer code présent, CI, fusion et runtime ; ne pas créer branche concurrente",
+      "register_candidates": "RELATIONS / LOTS / UNITES / SOURCES / CONTROLES",
+      "evidence": "Repository ID, SHA, chemin/symbole, issue/PR/run et relation à l’exigence",
+      "directions": [
+        {
+          "id": "PAIR-02-AB",
+          "source": "CT",
+          "target": "GH",
+          "mission": "Relier besoins, architecture, arbitrages et unités de travail aux issues, composants et PR admissibles",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-02-BA",
+          "source": "GH",
+          "target": "CT",
+          "mission": "Restituer code, architecture, état des travaux, tests et révisions vers les connaissances et décisions du projet",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-03",
+      "primary": true,
+      "source": "CT",
+      "target": "MC",
+      "reference": "COUPLES_UNIVERS.md#PAIR-03",
+      "prerequisites": "App ID, fournisseur/instance, contrat, transport, session, scope cible, mandat",
+      "mechanisms_to_discover": "MCP Application et transport authentifié ; catalogue effectif, WUO discovery",
+      "coordination": "Découvrir contrat et effet ; ping/réconciliation/inventaire selon règles du fournisseur ; vérifier scope et autorisation ; invoquer seulement admissible ; qualifier résultat et lier au message",
+      "guardrails": "Catalogue ≠ accès ≠ permission ≠ invocation ; ne pas enregistrer jetons ou créer session/claim en audit",
+      "register_candidates": "CONFIGURATION / RELATIONS / LOTS / CONTROLES / CHECKPOINTS",
+      "evidence": "Contrat/version, identité cible, résultat réel assaini, référence session/receipt et état",
+      "directions": [
+        {
+          "id": "PAIR-03-AB",
+          "source": "CT",
+          "target": "MC",
+          "mission": "Exprimer l’intention, résoudre la cible, sélectionner les capacités et paramètres admissibles",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-03-BA",
+          "source": "MC",
+          "target": "CT",
+          "mission": "Recevoir résultats, états de tâches, preuves, erreurs et checkpoints ; enrichir connaissances et prochaine action",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-04",
+      "primary": true,
+      "source": "CT",
+      "target": "CL",
+      "reference": "COUPLES_UNIVERS.md#PAIR-04",
+      "prerequisites": "Projet, Server ID, environnement, service, répertoire/instance, mandat",
+      "mechanisms_to_discover": "MCP SSH/API cloud ou autre accès indépendamment autorisé",
+      "coordination": "Résoudre projet/hôte ; consulter inventaire borné ; distinguer plan/config/installé/actif ; rapprocher exigences ; transmettre intervention au propriétaire si autorisée ; capitaliser résultat",
+      "guardrails": "Pas de scan hors scope, ni de shell/écriture déduits d’un simple accès lecture ; logs assainis",
+      "register_candidates": "SOURCES / RELATIONS / CONFIGURATION / ECARTS",
+      "evidence": "Hôte, service, révision/digest, horodatage et observation pertinente",
+      "directions": [
+        {
+          "id": "PAIR-04-AB",
+          "source": "CT",
+          "target": "CL",
+          "mission": "Conserver besoins d’infrastructure, capacité, réseau, stockage, contraintes de service et demandes d’intervention",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-04-BA",
+          "source": "CL",
+          "target": "CT",
+          "mission": "Restituer inventaire, état des services, versions, contraintes et preuves d’exploitation",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-05",
+      "primary": true,
+      "source": "CT",
+      "target": "PL",
+      "reference": "COUPLES_UNIVERS.md#PAIR-05",
+      "prerequisites": "Projet, instance Plesk, abonnement, domaine, vhost, cible runtime, scope",
+      "mechanisms_to_discover": "Connecteur/API/CLI Plesk ou capacité MCP admissible",
+      "coordination": "Résoudre abonnement/domaine ; lire vhost et cible ; vérifier mapping projet ; si changement admis suivre provisionnement natif ; vérifier accès et lier preuves au besoin",
+      "guardrails": "URL seule ne prouve ni abonnement ni document root ; aucun provisionnement implicite",
+      "register_candidates": "RELATIONS / CONFIGURATION / SOURCES / CONTROLES",
+      "evidence": "Identité Plesk, domaine/vhost, cible, état et reçu de configuration",
+      "directions": [
+        {
+          "id": "PAIR-05-AB",
+          "source": "CT",
+          "target": "PL",
+          "mission": "Conserver demande de domaine, routage, hébergement, certificat et exigences web",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-05-BA",
+          "source": "PL",
+          "target": "CT",
+          "mission": "Restituer configuration effective, domaine, contraintes et écarts de l’hébergement",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-06",
+      "primary": true,
+      "source": "DR",
+      "target": "GH",
+      "reference": "COUPLES_UNIVERS.md#PAIR-06",
+      "prerequisites": "Document ID/révision/section, repo ID/SHA/chemin, confidentialité, projet",
+      "mechanisms_to_discover": "Connecteurs Drive et GitHub, références ISA/SCCI et autorités documentaires natives",
+      "coordination": "Résoudre équivalences documentaires ; comparer versions ; lier unité/section au SHA ; détecter divergence ; conserver les deux ; persister delta et relire si admis",
+      "guardrails": "Aucun original privé vers dépôt public ; ne pas substituer miroir historique à autorité active",
+      "register_candidates": "DOCUMENTS / UNITES / RELATIONS / CONTROLES",
+      "evidence": "Révision documentaire, SHA/locateur, preuve du rattachement et éventuel reçu",
+      "directions": [
+        {
+          "id": "PAIR-06-AB",
+          "source": "DR",
+          "target": "GH",
+          "mission": "Relier exigences, décisions, roadmaps et spécifications aux composants et travaux versionnés ; transférer seulement contenu admissible",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-06-BA",
+          "source": "GH",
+          "target": "DR",
+          "mission": "Relier commits, PR, architecture, résultats et documentation technique aux registres privés et CHKB",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-07",
+      "primary": true,
+      "source": "DR",
+      "target": "MC",
+      "reference": "COUPLES_UNIVERS.md#PAIR-07",
+      "prerequisites": "Document ID/révision, mission/continuity, fournisseur, session/scope, propriétaire",
+      "mechanisms_to_discover": "ISA/SCCI, connecteur documentaire, outils de contexte/reprise MCP autorisés ; lien indirect possible",
+      "coordination": "Lire autorité et admissibilité ; résoudre continuité ; comparer état natif/documentaire ; conserver blocages ; appliquer persistance CAS via autorité, sans modifier état MCP par simple écriture Docs",
+      "guardrails": "Mandat documentaire n’est pas admission ; ne pas créer ProjectRecord/Task ID à partir du texte",
+      "register_candidates": "LOTS / CHECKPOINTS / EVENEMENTS_ET_RECEPTIONS / CONTROLES",
+      "evidence": "Révision du mandat, statut de résolution, receipt/checkpoint, relecture",
+      "directions": [
+        {
+          "id": "PAIR-07-AB",
+          "source": "DR",
+          "target": "MC",
+          "mission": "Mettre à disposition références de mission, décisions, mandats et checkpoints documentaires ; vérifier leur statut natif",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-07-BA",
+          "source": "MC",
+          "target": "DR",
+          "mission": "Rapprocher reçus, tâches, sessions, états, preuves et lacunes avec journal documentaire",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-08",
+      "primary": true,
+      "source": "DR",
+      "target": "CL",
+      "reference": "COUPLES_UNIVERS.md#PAIR-08",
+      "prerequisites": "Document/section/révision, Server ID, environnement, service et périmètre",
+      "mechanisms_to_discover": "Connecteurs indépendamment autorisés et inventaire MCP/cloud ; pas de connexion Drive-hôte supposée",
+      "coordination": "Lire procédure propriétaire ; résoudre hôte ; observer état autorisé ; comparer plan et réalité ; classer delta ; conserver dans autorité documentaire si admis",
+      "guardrails": "Ne pas copier secrets, dumps, logs complets ou sauvegardes privées sans mandat ; existence d’une archive ≠ restauration vérifiée",
+      "register_candidates": "SOURCES / DOCUMENTS / CONFIGURATION / ECARTS",
+      "evidence": "Révision de procédure, observation hôte, preuve de sauvegarde/restauration si applicable",
+      "directions": [
+        {
+          "id": "PAIR-08-AB",
+          "source": "DR",
+          "target": "CL",
+          "mission": "Relier plans, procédures, inventaires historiques et demandes aux hôtes/services concernés",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-08-BA",
+          "source": "CL",
+          "target": "DR",
+          "mission": "Actualiser cartographies, capacité, état des services, sauvegardes et incidents par preuves bornées",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-09",
+      "primary": true,
+      "source": "DR",
+      "target": "PL",
+      "reference": "COUPLES_UNIVERS.md#PAIR-09",
+      "prerequisites": "Document ID/révision, instance Plesk, abonnement, domaine/vhost",
+      "mechanisms_to_discover": "Connecteur documentaire et outil Plesk/MCP autorisé",
+      "coordination": "Résoudre référence documentaire et domaine ; lire configuration bornée ; rapprocher historique/actif ; lier preuve et éventuel reçu ; relecture après persistance",
+      "guardrails": "Ne pas déduire un vhost d’un domaine écrit ; ne pas archiver valeurs de secrets",
+      "register_candidates": "DOCUMENTS / RELATIONS / CONFIGURATION / ECARTS",
+      "evidence": "Document/révision et identités Plesk, observation datée et preuve de liaison",
+      "directions": [
+        {
+          "id": "PAIR-09-AB",
+          "source": "DR",
+          "target": "PL",
+          "mission": "Relier plans de domaines, règles de routage, architecture et procédures aux ressources d’hébergement",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-09-BA",
+          "source": "PL",
+          "target": "DR",
+          "mission": "Capitaliser configuration observée, extensions, certificats, écarts et interventions",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-10",
+      "primary": true,
+      "source": "GH",
+      "target": "MC",
+      "reference": "COUPLES_UNIVERS.md#PAIR-10",
+      "prerequisites": "Repo ID/SHA, installation/connexion, Project UID, instance MCP, catalogue/contrat, scope",
+      "mechanisms_to_discover": "GitHub App/API, GitRegistry et résolveurs ; pour le fournisseur, CI et Governed Deploy propriétaires",
+      "coordination": "Distinguer repo fournisseur/cible ; vérifier G1 si projet MCP ; relire instructions ; adopter branche/PR et admission E1/E2 ; comparer source/catalogue/client ; vérifier portée du changement",
+      "guardrails": "Pas de fusion/installation implicite ; outil dans code ≠ exposé ; connexion ne prouve pas Project Binding ; pas de contournement de refus",
+      "register_candidates": "RELATIONS / SOURCES / LOTS / CONTROLES",
+      "evidence": "Repo/SHA, contrat/digest, preuve d’installation et scope, CI/deploy et catalogue/client selon effet",
+      "directions": [
+        {
+          "id": "PAIR-10-AB",
+          "source": "GH",
+          "target": "MC",
+          "mission": "Relier source, composants, contrats, CI et releases du MCP au catalogue/runtime ; ou référencer le dépôt cible exploité",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-10-BA",
+          "source": "MC",
+          "target": "GH",
+          "mission": "Restituer résolutions, accès GitHub autorisés, tâches, diagnostics et preuves à la mémoire logicielle",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-11",
+      "primary": true,
+      "source": "GH",
+      "target": "CL",
+      "reference": "COUPLES_UNIVERS.md#PAIR-11",
+      "prerequisites": "Repo ID/SHA, build/digest, environnement, Server ID, service, procédure propriétaire",
+      "mechanisms_to_discover": "CI/CD, OIDC, Git checkout autorisé, Docker/PM2 et outils de déploiement propriétaires",
+      "coordination": "Résoudre repo et mapping ; observer état Git/hôte/runtime séparément ; vérifier provenance artefact ; si mandat appliquer pipeline ; vérifier santé/version ; restituer preuves",
+      "guardrails": "Ne pas assimiler HEAD local à code actif ; pas de git pull/deploy ou patch production implicite",
+      "register_candidates": "SOURCES / RELATIONS / CONTROLES / CHECKPOINTS",
+      "evidence": "SHA exact, build/digest, run, hôte, version active, santé et reçu de rollback si applicable",
+      "directions": [
+        {
+          "id": "PAIR-11-AB",
+          "source": "GH",
+          "target": "CL",
+          "mission": "Relier révisions et artefacts validés aux déploiements ciblés et à leurs conditions",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-11-BA",
+          "source": "CL",
+          "target": "GH",
+          "mission": "Remonter checkout et version runtime vers source, CI, release, écarts ou rollback",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-12",
+      "primary": true,
+      "source": "GH",
+      "target": "PL",
+      "reference": "COUPLES_UNIVERS.md#PAIR-12",
+      "prerequisites": "Repo ID/SHA, abonnement, domaine, vhost, checkout et document root",
+      "mechanisms_to_discover": "Intégration Git Plesk si installée, pipeline, proxy ou mapping MCP ; routes indirectes admises",
+      "coordination": "Lire mapping et configuration ; distinguer checkout, build, document root et service ; rapprocher SHA ; vérifier autorité de déploiement avant effet ; conserver écarts",
+      "guardrails": "Le checkout peut être hors vhost ; Plesk Git n’est pas systématique ; ne pas déployer sur simple concordance de nom",
+      "register_candidates": "RELATIONS / CONFIGURATION / SOURCES / CONTROLES",
+      "evidence": "Repo/SHA, vhost, répertoire et service cible, preuve de routage/version",
+      "directions": [
+        {
+          "id": "PAIR-12-AB",
+          "source": "GH",
+          "target": "PL",
+          "mission": "Relier source/build, scripts et configuration déclarative aux sites et services concernés",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-12-BA",
+          "source": "PL",
+          "target": "GH",
+          "mission": "Remonter domaine, vhost, checkout, routage et runtime vers repo/artefact source",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-13",
+      "primary": true,
+      "source": "MC",
+      "target": "CL",
+      "reference": "COUPLES_UNIVERS.md#PAIR-13",
+      "prerequisites": "Instance MCP, Server ID, environnement, scope cible, contrat outil, mapping, service",
+      "mechanisms_to_discover": "Adaptateurs SSH/cloud, outils natifs d’inventaire et exécution ; fournisseur ou hôte cible distincts",
+      "coordination": "Identifier hôte fournisseur vs hôte exploité ; lire scope/contrat ; invoquer observation admissible ; si effet mandaté suivre procédure propriétaire ; attester résultats",
+      "guardrails": "Accès à S1 n’autorise pas S2 ; aucun effet implicite ; identité du fournisseur ≠ identité de l’hôte cible",
+      "register_candidates": "RELATIONS / CONFIGURATION / CONTROLES / CHECKPOINTS",
+      "evidence": "Instance fournisseur, cible, contrat, résultat, version/temps et attestation",
+      "directions": [
+        {
+          "id": "PAIR-13-AB",
+          "source": "MC",
+          "target": "CL",
+          "mission": "Sélectionner capacités autorisées de découverte, diagnostic, maintenance ou déploiement ; rattacher intentions aux cibles",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-13-BA",
+          "source": "CL",
+          "target": "MC",
+          "mission": "Restituer état réel, résultats, erreurs, capacités d’hôte et versions au catalogue de preuves",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-14",
+      "primary": true,
+      "source": "MC",
+      "target": "PL",
+      "reference": "COUPLES_UNIVERS.md#PAIR-14",
+      "prerequisites": "Instance MCP, contrat, instance Plesk, abonnement, domaine, scope, mandat",
+      "mechanisms_to_discover": "Résolveurs et adaptateurs Plesk, capacités natives ; API/CLI selon autorité",
+      "coordination": "Résoudre domaine/abonnement/hôte ; distinguer session web et session MCP ; vérifier contrat/effet ; observer avant changement ; si autorisé appliquer mécanisme natif et attester",
+      "guardrails": "Cookie web ≠ session MCP ; domaine trouvé ≠ permission de modifier ; ne pas créer de sous-domaine en découverte",
+      "register_candidates": "RELATIONS / CONFIGURATION / CONTROLES / LOTS",
+      "evidence": "Scope, identités Plesk, contrat et résultat de résolution/provisionnement admissible",
+      "directions": [
+        {
+          "id": "PAIR-14-AB",
+          "source": "MC",
+          "target": "PL",
+          "mission": "Découvrir ou exploiter ressources web autorisées ; rattacher provisionnement aux projets et travaux",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-14-BA",
+          "source": "PL",
+          "target": "MC",
+          "mission": "Remonter inventaire, configuration, identité de domaine, reçus et erreurs vers gouvernance et mémoire",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-15",
+      "primary": true,
+      "source": "CL",
+      "target": "PL",
+      "reference": "COUPLES_UNIVERS.md#PAIR-15",
+      "prerequisites": "Server ID, instance Plesk, abonnement, domaine/vhost, service, environnement",
+      "mechanisms_to_discover": "API/CLI Plesk, inventaires système autorisés, proxy/DNS et services propriétaires",
+      "coordination": "Identifier hôte et instance ; lire inventaire et configuration bornés ; résoudre service cible et routage ; comparer états ; qualifier écarts ; appliquer changements uniquement selon mandat",
+      "guardrails": "Plesk peut être absent ; hébergement ≠ checkout ≠ runtime ; pas de changement système ou DNS implicite",
+      "register_candidates": "RELATIONS / CONFIGURATION / SOURCES / ECARTS",
+      "evidence": "Hôte, abonnement/vhost, service, config non secrète, observation et preuve de routage",
+      "directions": [
+        {
+          "id": "PAIR-15-AB",
+          "source": "CL",
+          "target": "PL",
+          "mission": "Relier hôte, ressources système, services et contraintes au plan d’hébergement",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-15-BA",
+          "source": "PL",
+          "target": "CL",
+          "mission": "Relier abonnement, vhost, proxy, domaine, certificats et config aux processus/services actifs",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-16",
+      "primary": false,
+      "source": "CT",
+      "target": "AP",
+      "reference": "COUPLES_UNIVERS.md#PAIR-16",
+      "prerequisites": "Conversation/projet, identité application, URL/environnement, exigence et test",
+      "mechanisms_to_discover": "Client web/API et outils autorisés ; lien direct ou indirect",
+      "coordination": "Identifier application et environnement ; relier exigence ; observer/tester sans effet non admis ; capitaliser résultat et lacune",
+      "guardrails": "HTTP seul ne démontre pas fonctionnalité ; ne pas créer de transaction de test non autorisée",
+      "register_candidates": "UNITES / RELATIONS / CONTROLES",
+      "evidence": "Exigence, environnement, test et résultat fonctionnel",
+      "directions": [
+        {
+          "id": "PAIR-16-AB",
+          "source": "CT",
+          "target": "AP",
+          "mission": "Relier exigences, parcours et décisions aux fonctionnalités et critères de recette",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-16-BA",
+          "source": "AP",
+          "target": "CT",
+          "mission": "Remonter retours, incidents, tests, versions et nouvelles demandes vers la conception",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-17",
+      "primary": false,
+      "source": "DR",
+      "target": "AP",
+      "reference": "COUPLES_UNIVERS.md#PAIR-17",
+      "prerequisites": "Document/révision, produit/instance, version, fonctionnalité",
+      "mechanisms_to_discover": "Connecteurs documentaires et tests web/API autorisés",
+      "coordination": "Lire spécification active ; identifier version ; rapprocher test et exigences ; persister delta si admis et relire",
+      "guardrails": "Pas de données utilisateur ou secret dans preuve partagée ; distinguer documentation et fonctionnalité",
+      "register_candidates": "DOCUMENTS / UNITES / CONTROLES",
+      "evidence": "Révision, instance, version, résultat et reçu documentaire",
+      "directions": [
+        {
+          "id": "PAIR-17-AB",
+          "source": "DR",
+          "target": "AP",
+          "mission": "Relier spécifications, guides et recettes aux fonctionnalités",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-17-BA",
+          "source": "AP",
+          "target": "DR",
+          "mission": "Conserver preuves, écarts, notices et résultats dans les autorités",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-18",
+      "primary": false,
+      "source": "GH",
+      "target": "AP",
+      "reference": "COUPLES_UNIVERS.md#PAIR-18",
+      "prerequisites": "Repo/SHA, symbole, artefact, instance/version, fonctionnalité",
+      "mechanisms_to_discover": "CI/CD et preuves runtime, tests fonctionnels autorisés",
+      "coordination": "Résoudre chaîne de build/deploy ; vérifier version réellement active ; rapprocher tests fonctionnels et code ; classer lacune",
+      "guardrails": "Ne pas inférer fonctionnalité active depuis source ou tag seul",
+      "register_candidates": "RELATIONS / SOURCES / CONTROLES",
+      "evidence": "SHA, build, déploiement, instance et preuve fonctionnelle",
+      "directions": [
+        {
+          "id": "PAIR-18-AB",
+          "source": "GH",
+          "target": "AP",
+          "mission": "Relier code et artefacts à la fonctionnalité déployée",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-18-BA",
+          "source": "AP",
+          "target": "GH",
+          "mission": "Remonter fonctionnalité/incident vers composant, révision, test et travaux",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-19",
+      "primary": false,
+      "source": "MC",
+      "target": "AP",
+      "reference": "COUPLES_UNIVERS.md#PAIR-19",
+      "prerequisites": "Fournisseur/instance, outil/contrat, application cible/consommatrice, scope",
+      "mechanisms_to_discover": "MCP Application, API, adaptateurs et outils autorisés",
+      "coordination": "Distinguer application cible/fournisseur/consommateur ; découvrir contrat ; vérifier scope ; observer invocation admissible ; tracer résultat et impact",
+      "guardrails": "Disponibilité catalogue ≠ disponibilité cliente ni autorisation ; aucun effet métier implicite",
+      "register_candidates": "RELATIONS / CONFIGURATION / CONTROLES",
+      "evidence": "Contrat, invocation, cible, résultat, version et portée",
+      "directions": [
+        {
+          "id": "PAIR-19-AB",
+          "source": "MC",
+          "target": "AP",
+          "mission": "Relier capacités d’exploitation ou services consommés à l’application et ses composants",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-19-BA",
+          "source": "AP",
+          "target": "MC",
+          "mission": "Restituer résultats, erreurs, dépendances et impacts de version vers catalogue et mémoire",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-20",
+      "primary": false,
+      "source": "CL",
+      "target": "AP",
+      "reference": "COUPLES_UNIVERS.md#PAIR-20",
+      "prerequisites": "Server ID, instance/service, artefact/digest, application/version, environnement",
+      "mechanisms_to_discover": "Inventaire cloud/MCP et health/tests autorisés",
+      "coordination": "Résoudre service et instance ; comparer artefact/version ; lire état autorisé ; tester fonction applicable ; conserver preuves",
+      "guardrails": "Processus sain ≠ toutes fonctions validées ; pas d’accès aux données privées inutile",
+      "register_candidates": "SOURCES / RELATIONS / CONTROLES / ECARTS",
+      "evidence": "Hôte/service, version runtime, santé et résultat fonctionnel",
+      "directions": [
+        {
+          "id": "PAIR-20-AB",
+          "source": "CL",
+          "target": "AP",
+          "mission": "Relier processus, conteneurs, données et ressources à l’instance active",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-20-BA",
+          "source": "AP",
+          "target": "CL",
+          "mission": "Remonter santé, incidents et besoins de capacité vers l’infrastructure",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    },
+    {
+      "pair": "PAIR-21",
+      "primary": false,
+      "source": "PL",
+      "target": "AP",
+      "reference": "COUPLES_UNIVERS.md#PAIR-21",
+      "prerequisites": "Instance Plesk, abonnement, domaine/vhost, application/environnement, service cible",
+      "mechanisms_to_discover": "Configuration web, proxy, DNS, certificats et tests autorisés",
+      "coordination": "Résoudre domaine/abonnement ; vérifier routage vers instance ; observer version et fonctionnalité ; capitaliser écarts",
+      "guardrails": "Ne pas supposer que le code est dans le document root ; certificat valide ≠ produit fonctionnel",
+      "register_candidates": "RELATIONS / CONFIGURATION / CONTROLES",
+      "evidence": "Domaine/vhost, service, instance/version et preuve de fonctionnement",
+      "directions": [
+        {
+          "id": "PAIR-21-AB",
+          "source": "PL",
+          "target": "AP",
+          "mission": "Relier routage et configuration d’hébergement à l’application exposée",
+          "status": "NOT_EVALUATED"
+        },
+        {
+          "id": "PAIR-21-BA",
+          "source": "AP",
+          "target": "PL",
+          "mission": "Remonter URL, version, dysfonctionnements et preuves vers vhost/service",
+          "status": "NOT_EVALUATED"
+        }
+      ]
+    }
+  ],
+  "diagnostic_statuses": [
+    "NOT_EVALUATED",
+    "VERIFIED",
+    "DECLARED",
+    "RECONSTRUCTABLE",
+    "MISSING",
+    "AMBIGUOUS",
+    "CONFLICT",
+    "STALE",
+    "INACCESSIBLE",
+    "BLOCKED",
+    "NOT_APPLICABLE"
+  ],
+  "observation_fields": [
+    "check_or_direction_id",
+    "target_identity",
+    "authority_scope",
+    "applicability",
+    "status",
+    "observed_value_or_reference",
+    "source_locator",
+    "source_revision",
+    "observed_at_if_known",
+    "evidence_reference",
+    "access_boundary",
+    "reason",
+    "reconstruction_steps",
+    "question_if_essential",
+    "next_action",
+    "persistence_status",
+    "checkpoint",
+    "root_identity_reference",
+    "root_resolution_evidence_reference"
+  ],
+  "question_policy": {
+    "max_per_turn": 3,
+    "search_first": true,
+    "ask_only_if_essential": true,
+    "continue_independent_work": true,
+    "never_ask_for_secrets": true,
+    "never_infer_permission": true,
+    "root_first_exception_to_search_first": true,
+    "search_first_applies_to": "residual_fields_and_assisted_root_lookup"
+  },
+  "default_effect": "READ",
+  "historical_contracts": [
+    "CONTRAT.md",
+    "PHASES.md",
+    "MULTINIVEAU.md",
+    "ECOSYSTEMES.md",
+    "CONTINUITE.md",
+    "CONVERGENCE.md",
+    "CHAINES.md",
+    "LIVRE_MEMOIRE.md",
+    "COUPLES_UNIVERS.md",
+    "INTEGRATION.md",
+    "RECETTE.md"
+  ],
+  "root_gate": {
+    "contract": "ID_RACINE.md",
+    "required_for_new_patrimonial_invocation": true,
+    "first_question": "Quel est l’ID Racine du patrimoine que vous souhaitez retrouver, capitaliser, organiser ou reprendre ?",
+    "skip_question_if_explicit_or_confirmed_same_scope": true,
+    "if_unknown": "ASSISTED_LOOKUP_READ_ONLY",
+    "no_targeted_collection_before_resolved_scope": true,
+    "no_implicit_creation": true,
+    "no_permission_inheritance": true,
+    "states": [
+      "ROOT_INPUT_REQUIRED",
+      "ROOT_LOOKUP_ASSISTED",
+      "ROOT_RESOLVED",
+      "ROOT_PARTIAL",
+      "ROOT_AMBIGUOUS",
+      "ROOT_CONFLICT",
+      "ROOT_NOT_FOUND",
+      "ROOT_INACCESSIBLE",
+      "ROOT_CANDIDATE",
+      "ROOT_REGISTERED"
+    ],
+    "logical_record_fields": [
+      "root_id",
+      "root_type",
+      "authority",
+      "authority_scope",
+      "source_id",
+      "aliases",
+      "parent_children_references",
+      "resolution_status",
+      "evidence_reference",
+      "source_revision",
+      "authority_index",
+      "surface_resource_index",
+      "plugin_capability_index",
+      "pair_relation_index",
+      "private_original_index",
+      "knowledge_book_reference",
+      "register_references",
+      "work_and_release_references",
+      "coverage_and_boundaries",
+      "persistence_receipts",
+      "composite_state",
+      "checkpoint",
+      "next_action"
+    ],
+    "steps": [
+      "ROOT-00",
+      "ROOT-01",
+      "ROOT-02",
+      "ROOT-03",
+      "ROOT-04",
+      "ROOT-05",
+      "ROOT-06",
+      "ROOT-07",
+      "ROOT-08"
+    ],
+    "not_native_endpoint": true
+  },
+  "root_pyramid": {
+    "contract": "ID_RACINE.md#8",
+    "blueprint": "PYRAMIDE_RACINE.json",
+    "prepare_before_collection": true,
+    "template_is_not_instance": true,
+    "recursive_no_fixed_business_depth": true,
+    "bounded_traversal": true,
+    "temporal_history": true,
+    "native_identity_preserved": true,
+    "native_creation_requires_authority": true,
+    "branch_count": 16
+  },
+  "root_coordinates": {
+    "contract": "ID_RACINE.md#9",
+    "blueprint": "COORDONNEES_RACINE.json",
+    "slot_count": 9,
+    "prepare_before_descendant_population": true,
+    "required_slots_conditional_values": true,
+    "multiple_scoped_targets": true,
+    "no_native_creation": true
+  },
+  "preconstruction": {
+    "contract": "PRECONSTRUCTION.md",
+    "catalogue": "CATALOGUE_GLOBAL.json",
+    "processes": "PROCESSUS_UNIVERS.json",
+    "maturity": "NIVEAUX_MATURITE.json",
+    "root_gate_refinement": "explicit root -> resolve; supplied resource -> resolve inverse index before asking; no root or resource -> ask ID Racine; global catalogue-only -> authorized inventory without project root; ambiguous candidates -> ask choice, no writes",
+    "preserve_prior_gate_for_no_root_no_coordinate": true,
+    "selection_modes": [
+      "AUTO",
+      "EXISTING",
+      "NEW",
+      "LATER",
+      "NONE"
+    ]
+  }
+}

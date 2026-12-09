@@ -1,0 +1,276 @@
+{
+  "schema_version": "1.0",
+  "nature": "GENERIC_MATURITY_VIEW_NOT_NEW_PIPELINE",
+  "levels": [
+    {
+      "id": "LV-00",
+      "label": "Identité",
+      "surface_refs": [
+        "CT",
+        "DR",
+        "GH",
+        "MC"
+      ],
+      "deliverables": "ID Racine, objet, finalité, type, scope et méthode",
+      "gate_evidence": "root resolution; explicit type and ownership",
+      "state": "NOT_EVALUATED",
+      "dependencies": [],
+      "dependency_semantics": "advisory order; verify actual prerequisites per unit, parallel independent work allowed"
+    },
+    {
+      "id": "LV-01",
+      "label": "Socle de réalisation",
+      "surface_refs": [
+        "GH",
+        "CL",
+        "PL",
+        "MC"
+      ],
+      "deliverables": "repo paramétré, serveur et domaine/sous-domaine/slug cible, mapping MCP, méthode, Apps, CI",
+      "gate_evidence": "repository settings and native method qualified; planned targets and bindings; physical provisioning before dependent execution",
+      "state": "NOT_EVALUATED",
+      "dependencies": [
+        "LV-00"
+      ],
+      "dependency_semantics": "advisory order; verify actual prerequisites per unit, parallel independent work allowed"
+    },
+    {
+      "id": "LV-02",
+      "label": "Organisation intellectuelle",
+      "surface_refs": [
+        "CT",
+        "DR"
+      ],
+      "deliverables": "projet/conversations, missions, instructions, sources et filiations",
+      "gate_evidence": "native identities or declared gaps; organized missions and instructions",
+      "state": "NOT_EVALUATED",
+      "dependencies": [
+        "LV-01"
+      ],
+      "dependency_semantics": "advisory order; verify actual prerequisites per unit, parallel independent work allowed"
+    },
+    {
+      "id": "LV-03",
+      "label": "Organisation documentaire",
+      "surface_refs": [
+        "DR",
+        "CT",
+        "GH"
+      ],
+      "deliverables": "autorités, registre conversations, originaux, CHKB, classification",
+      "gate_evidence": "private destination, authority, revision and persistence or explicit gap",
+      "state": "NOT_EVALUATED",
+      "dependencies": [
+        "LV-02"
+      ],
+      "dependency_semantics": "advisory order; verify actual prerequisites per unit, parallel independent work allowed"
+    },
+    {
+      "id": "LV-04",
+      "label": "Conception fonctionnelle",
+      "surface_refs": [
+        "CT",
+        "DR",
+        "GH"
+      ],
+      "deliverables": "objet, objectifs, besoins, exigences, domaines, modules, fonctionnalités et actions",
+      "gate_evidence": "traceable requirements and acceptance criteria for selected scope",
+      "state": "NOT_EVALUATED",
+      "dependencies": [
+        "LV-03"
+      ],
+      "dependency_semantics": "advisory order; verify actual prerequisites per unit, parallel independent work allowed"
+    },
+    {
+      "id": "LV-05",
+      "label": "Conception technique",
+      "surface_refs": [
+        "CT",
+        "DR",
+        "GH",
+        "MC",
+        "CL",
+        "PL"
+      ],
+      "deliverables": "architectures applicative, logicielle, données, API, sécurité, communication, infra, build/deploy et exploitation",
+      "gate_evidence": "versioned technical specs and contracts sufficient for selected implementation",
+      "state": "NOT_EVALUATED",
+      "dependencies": [
+        "LV-04"
+      ],
+      "dependency_semantics": "advisory order; verify actual prerequisites per unit, parallel independent work allowed"
+    },
+    {
+      "id": "LV-06",
+      "label": "Organisation réalisation",
+      "surface_refs": [
+        "CT",
+        "DR",
+        "GH",
+        "MC"
+      ],
+      "deliverables": "programmes, chantiers, lots, tâches, dépendances, critères",
+      "gate_evidence": "native task owner and scope, no duplicate queue",
+      "state": "NOT_EVALUATED",
+      "dependencies": [
+        "LV-05"
+      ],
+      "dependency_semantics": "advisory order; verify actual prerequisites per unit, parallel independent work allowed"
+    },
+    {
+      "id": "LV-07",
+      "label": "Programmation",
+      "surface_refs": [
+        "GH",
+        "MC"
+      ],
+      "deliverables": "code, fonctions, intégrations, tests unitaires",
+      "gate_evidence": "implementation references to specs and native method",
+      "state": "NOT_EVALUATED",
+      "dependencies": [
+        "LV-06"
+      ],
+      "dependency_semantics": "advisory order; verify actual prerequisites per unit, parallel independent work allowed"
+    },
+    {
+      "id": "LV-08",
+      "label": "Qualification",
+      "surface_refs": [
+        "GH",
+        "MC",
+        "CL",
+        "PL"
+      ],
+      "deliverables": "tests, CI, qualité, sécurité, critères acceptation",
+      "gate_evidence": "exact revision evidence; failures retained",
+      "state": "NOT_EVALUATED",
+      "dependencies": [
+        "LV-07"
+      ],
+      "dependency_semantics": "advisory order; verify actual prerequisites per unit, parallel independent work allowed"
+    },
+    {
+      "id": "LV-09",
+      "label": "Déploiement",
+      "surface_refs": [
+        "GH",
+        "MC",
+        "CL",
+        "PL"
+      ],
+      "deliverables": "build, artefact, serveur, domaine, runtime",
+      "gate_evidence": "admissible release, verified target, native deploy receipt and live observation",
+      "state": "NOT_EVALUATED",
+      "dependencies": [
+        "LV-08"
+      ],
+      "dependency_semantics": "advisory order; verify actual prerequisites per unit, parallel independent work allowed"
+    },
+    {
+      "id": "LV-10",
+      "label": "Exploitation évolution",
+      "surface_refs": [
+        "CL",
+        "PL",
+        "MC",
+        "GH"
+      ],
+      "deliverables": "maintenance, incidents, versions, observations, nouvelles fonctions",
+      "gate_evidence": "observable runtime, maintenance and continuity",
+      "state": "NOT_EVALUATED",
+      "dependencies": [
+        "LV-09"
+      ],
+      "dependency_semantics": "advisory order; verify actual prerequisites per unit, parallel independent work allowed"
+    },
+    {
+      "id": "LV-11",
+      "label": "Capitalisation permanente",
+      "surface_refs": [
+        "CT",
+        "DR",
+        "GH",
+        "MC",
+        "CL",
+        "PL"
+      ],
+      "deliverables": "originaux, connaissances, chronologie, versions, relations, preuves, checkpoints",
+      "gate_evidence": "transversal at every level; no claim complete without verified coverage/persistence",
+      "state": "NOT_EVALUATED",
+      "dependencies": [],
+      "dependency_semantics": "advisory order; verify actual prerequisites per unit, parallel independent work allowed"
+    }
+  ],
+  "web_application_profile": {
+    "foundation_priority": [
+      "GH",
+      "CL",
+      "PL",
+      "MC"
+    ],
+    "required_planning": [
+      "repository configured by native method",
+      "destination server identified",
+      "domain/subdomain or contextualized slug identified",
+      "root bindings and MCP capability path",
+      "organized ChatGPT conversations and Drive documentation before dependent implementation"
+    ],
+    "physical_provisioning": "explicit selection, authorization and native prerequisites; deferral allowed for nondependent work; never deploy without verified target",
+    "non_web_or_autonomous": "adapt applicability, retain slots and history"
+  },
+  "architecture_views": [
+    "functional",
+    "application",
+    "software",
+    "data",
+    "API",
+    "security",
+    "infrastructure",
+    "communication",
+    "build_deploy",
+    "operations"
+  ],
+  "trace_chain": [
+    "original_message",
+    "atomic_knowledge",
+    "requirement_or_decision",
+    "functional_module_or_feature",
+    "technical_spec_contract",
+    "native_work_unit",
+    "code_symbol_revision",
+    "test_evidence",
+    "build_release",
+    "deployment_runtime",
+    "returned_knowledge_checkpoint"
+  ],
+  "status_values": [
+    "NOT_EVALUATED",
+    "TO_PREPARE",
+    "PARTIAL",
+    "CONSTITUTED",
+    "QUALIFIED",
+    "NOT_APPLICABLE",
+    "BLOCKED"
+  ],
+  "record_fields": [
+    "root_ref",
+    "level_ref",
+    "component_ref",
+    "environment_ref",
+    "applicability",
+    "observed_state",
+    "target_state",
+    "delta",
+    "gate_evidence_refs",
+    "dependency_refs",
+    "process_refs",
+    "capability_refs",
+    "owner",
+    "source_revision",
+    "checkpoint",
+    "persistence_receipt",
+    "next_action"
+  ],
+  "capitalization": "LV-11 is transversal, not a final-only task",
+  "no_global_maturity_claim": "qualification per component and evidence; no unweighted percentage as proof"
+}

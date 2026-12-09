@@ -1,0 +1,679 @@
+{
+  "schema_version": "1.0",
+  "plugin_release": "0.1.15",
+  "nature": "GENERIC_ADDITIVE_PRODUCT_MODEL_NOT_NATIVE_REGISTRY",
+  "references": [
+    "ID_RACINE.md",
+    "PRECONSTRUCTION.md",
+    "CATALOGUE_GLOBAL.json",
+    "PROCESSUS_UNIVERS.json",
+    "NIVEAUX_MATURITE.json",
+    "COORDONNEES_RACINE.json",
+    "PYRAMIDE_RACINE.json",
+    "MATRICE_SYNTAXONOMIE.json",
+    "COUPLES_UNIVERS.md",
+    "PHASES.md",
+    "CHAINES.md",
+    "LIVRE_MEMOIRE.md",
+    "COCKPIT.md",
+    "RECETTE.md",
+    "RECETTE_PROJET_MAITRE.md"
+  ],
+  "profiles": {
+    "WEB_PRODUCT": "product root, initial master project, initial web application; prepare technical and intellectual foundations, three plans",
+    "OTHER": "preserve native identity and structure, no forced master project or hosting"
+  },
+  "identity_types": [
+    {
+      "type": "PRODUCT_ROOT",
+      "label": "Produit",
+      "branch_ref": "ROOT-BR-ORG",
+      "identity_rule": "ID Racine attesté; conserver historique",
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "type": "MASTER_PROJECT",
+      "label": "Projet maître",
+      "branch_ref": "ROOT-BR-ORG",
+      "identity_rule": "projet propriétaire initial; mandat et succession",
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "type": "CHILD_PROJECT",
+      "label": "Projet enfant",
+      "branch_ref": "ROOT-BR-ORG",
+      "identity_rule": "projet natif; contribution au produit",
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "type": "CHATGPT_PROJECT",
+      "label": "Projet ChatGPT",
+      "branch_ref": "ROOT-BR-CT",
+      "identity_rule": "Project ID natif",
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "type": "CONVERSATION",
+      "label": "Conversation",
+      "branch_ref": "ROOT-BR-CT",
+      "identity_rule": "UUID et scope",
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "type": "DRIVE_RESOURCE",
+      "label": "Dossier/document Drive",
+      "branch_ref": "ROOT-BR-DR",
+      "identity_rule": "File/Folder ID natif et compte",
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "type": "REPOSITORY",
+      "label": "Repository GitHub",
+      "branch_ref": "ROOT-BR-GH",
+      "identity_rule": "Repository ID, owner",
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "type": "MCP_PROJECT_RECORD",
+      "label": "Registre projet MCP",
+      "branch_ref": "ROOT-BR-MC-OPS",
+      "identity_rule": "ID initial et autorité; distinct de Project UID/Continuity ID",
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "type": "SERVER",
+      "label": "Serveur",
+      "branch_ref": "ROOT-BR-CL",
+      "identity_rule": "Server ID et compte fournisseur",
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "type": "DOMAIN_ROUTE",
+      "label": "Domaine/vhost/route",
+      "branch_ref": "ROOT-BR-PL",
+      "identity_rule": "instance, abonnement, FQDN, route; distinguer objets",
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "type": "APPLICATION",
+      "label": "Application",
+      "branch_ref": "ROOT-BR-AP",
+      "identity_rule": "identité produit/composant; distinct de runtime",
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "type": "ENVIRONMENT",
+      "label": "Environnement",
+      "branch_ref": "ROOT-BR-CL",
+      "identity_rule": "rôle et environnement natif",
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "type": "SERVICE_INSTANCE",
+      "label": "Service/instance",
+      "branch_ref": "ROOT-BR-CL",
+      "identity_rule": "service, serveur et environnement",
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "type": "ARTIFACT",
+      "label": "Build/artefact",
+      "branch_ref": "ROOT-BR-GH-WORK",
+      "identity_rule": "identité native et empreinte",
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "type": "RELEASE",
+      "label": "Release",
+      "branch_ref": "ROOT-BR-GH-WORK",
+      "identity_rule": "release ID et SHA",
+      "state": "NOT_EVALUATED"
+    },
+    {
+      "type": "DEPLOYMENT",
+      "label": "Déploiement",
+      "branch_ref": "ROOT-BR-CL",
+      "identity_rule": "reçu natif, version et cible",
+      "state": "NOT_EVALUATED"
+    }
+  ],
+  "identity_fields": [
+    "native_ref",
+    "root_ref",
+    "master_project_ref",
+    "parent_ref",
+    "authority",
+    "scope",
+    "role",
+    "environment_ref",
+    "alias_refs",
+    "source_revision",
+    "valid_from",
+    "valid_to",
+    "status",
+    "evidence_refs",
+    "checkpoint"
+  ],
+  "identity_rule": "adopt existing identities, preserve historical root, distinguish role; no artificial native ID; master project unique active target for initial web product, historical succession preserved; ambiguous candidates require resolution",
+  "coordinate_refs": [
+    "ROOT-COORD-01",
+    "ROOT-COORD-02",
+    "ROOT-COORD-03",
+    "ROOT-COORD-04",
+    "ROOT-COORD-05",
+    "ROOT-COORD-06",
+    "ROOT-COORD-07",
+    "ROOT-COORD-08",
+    "ROOT-COORD-09"
+  ],
+  "coordinate_context": [
+    "master_project_ref",
+    "component_ref",
+    "environment_ref",
+    "role",
+    "authority",
+    "source_revision",
+    "qualification"
+  ],
+  "domain_context": "ROOT-COORD-03/04 retain existing types; direct domain or parent domain contextual reference, not fabricated subdomain",
+  "environment_roles": [
+    "DEVELOPMENT",
+    "TEST",
+    "STAGING",
+    "PRODUCTION",
+    "OTHER"
+  ],
+  "environment_fields": [
+    "environment_ref",
+    "role",
+    "repo_refs",
+    "server_refs",
+    "domain_route_refs",
+    "service_refs",
+    "config_refs",
+    "mcp_mapping_refs",
+    "deployment_refs",
+    "isolation_evidence",
+    "capacity_evidence",
+    "authority",
+    "status",
+    "checkpoint"
+  ],
+  "technical_preparation": [
+    "resolve_repository_and_native_method",
+    "diagnose_repository_settings",
+    "identify_development_and_production_targets",
+    "verify_server_capacity_and_domain_context",
+    "prepare_mappings_and_deploy_chain",
+    "resolve_actual_MCP_contracts",
+    "qualify_preconditions"
+  ],
+  "intellectual_preparation": [
+    "resolve_project_or_conversations",
+    "organize_missions_instructions_and_filiations",
+    "resolve_Drive_authorities",
+    "prepare_conversation_and_knowledge_register_views",
+    "prepare_design_specifications"
+  ],
+  "ordering": "technical foundation priority; intellectual organization starts from first idea, even before repository; parallel independent work; no dependent programming without sufficient specs; no deploy without verified target and admissible version",
+  "plan_types": [
+    {
+      "type": "PLAN-DESIGN",
+      "label": "Conception",
+      "level_refs": [
+        "LV-02",
+        "LV-03",
+        "LV-04",
+        "LV-05"
+      ],
+      "unit_types": [
+        "vision",
+        "objectifs",
+        "besoins",
+        "exigences",
+        "décisions",
+        "règles métier",
+        "domaines",
+        "modules",
+        "sous-modules",
+        "fonctionnalités",
+        "actions/parcours",
+        "critères acceptation",
+        "architecture applicative",
+        "architecture logicielle",
+        "données",
+        "API/contrats",
+        "sécurité",
+        "infrastructure",
+        "communication",
+        "build/déploiement",
+        "exploitation"
+      ],
+      "qualification_inputs": [
+        "source conversation ou autorité",
+        "spécification versionnée",
+        "critères acceptation",
+        "dépendances"
+      ],
+      "state": "NOT_EVALUATED",
+      "hierarchy": "recursive, stable units and parent refs; no fixed depth",
+      "prepare_from_birth": true
+    },
+    {
+      "type": "PLAN-DEVELOPMENT",
+      "label": "Développement",
+      "level_refs": [
+        "LV-01",
+        "LV-05",
+        "LV-06",
+        "LV-07",
+        "LV-08"
+      ],
+      "unit_types": [
+        "méthode native",
+        "architecture code",
+        "programmes",
+        "chantiers",
+        "lots",
+        "sous-lots",
+        "unités",
+        "tâches",
+        "sous-tâches",
+        "opérations",
+        "interfaces",
+        "dépendances",
+        "tests",
+        "CI",
+        "releases"
+      ],
+      "qualification_inputs": [
+        "exigence/spécification ou justification",
+        "unité native",
+        "code et SHA",
+        "test et preuve"
+      ],
+      "state": "NOT_EVALUATED",
+      "hierarchy": "recursive, stable units and parent refs; no fixed depth",
+      "prepare_from_birth": true
+    },
+    {
+      "type": "PLAN-DEPLOYMENT",
+      "label": "Déploiement",
+      "level_refs": [
+        "LV-01",
+        "LV-05",
+        "LV-08",
+        "LV-09",
+        "LV-10"
+      ],
+      "unit_types": [
+        "environnements",
+        "mappings",
+        "composants cibles",
+        "services",
+        "dépendances",
+        "builds",
+        "artefacts",
+        "releases",
+        "configuration",
+        "migrations",
+        "installation",
+        "DNS/TLS/routage",
+        "health checks",
+        "rollback",
+        "observabilité",
+        "runtime",
+        "exploitation"
+      ],
+      "qualification_inputs": [
+        "version/artefact admissible",
+        "destination qualifiée",
+        "reçu déploiement",
+        "preuve runtime"
+      ],
+      "state": "NOT_EVALUATED",
+      "hierarchy": "recursive, stable units and parent refs; no fixed depth",
+      "prepare_from_birth": true
+    }
+  ],
+  "plan_fields": [
+    "plan_ref",
+    "root_ref",
+    "master_project_ref",
+    "type",
+    "authority",
+    "revision",
+    "parent_plan_ref",
+    "unit_refs",
+    "source_refs",
+    "state",
+    "coverage",
+    "evidence_refs",
+    "checkpoint"
+  ],
+  "unit_fields": [
+    "unit_ref",
+    "plan_ref",
+    "parent_ref",
+    "child_refs",
+    "native_refs",
+    "source_refs",
+    "scope",
+    "description",
+    "requirements",
+    "specification_refs",
+    "acceptance_criteria",
+    "dependencies",
+    "relation_refs",
+    "component_refs",
+    "environment_refs",
+    "observed_state",
+    "target_state",
+    "delta",
+    "version",
+    "evidence_refs",
+    "checkpoint"
+  ],
+  "relation_types": [
+    {
+      "type": "PRODUCT_HAS_MASTER",
+      "from": "PRODUCT_ROOT",
+      "to": "MASTER_PROJECT",
+      "cardinality_context": "1 active target, history 0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "PRODUCT_HAS_APPLICATION",
+      "from": "PRODUCT_ROOT",
+      "to": "APPLICATION",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "MASTER_USES_REPO",
+      "from": "MASTER_PROJECT",
+      "to": "REPOSITORY",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "MASTER_HAS_CHILD",
+      "from": "MASTER_PROJECT",
+      "to": "CHILD_PROJECT",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "MASTER_USES_CHATGPT",
+      "from": "MASTER_PROJECT",
+      "to": "CHATGPT_PROJECT",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "MASTER_USES_CONVERSATION",
+      "from": "MASTER_PROJECT",
+      "to": "CONVERSATION",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "MASTER_USES_DRIVE",
+      "from": "MASTER_PROJECT",
+      "to": "DRIVE_RESOURCE",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "MASTER_BOUND_MCP",
+      "from": "MASTER_PROJECT",
+      "to": "MCP_PROJECT_RECORD",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "REPO_TARGETS_ENV",
+      "from": "REPOSITORY",
+      "to": "ENVIRONMENT",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "ENV_HOSTED_ON",
+      "from": "ENVIRONMENT",
+      "to": "SERVER",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "ENV_EXPOSES_ROUTE",
+      "from": "ENVIRONMENT",
+      "to": "DOMAIN_ROUTE",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "ROUTE_TARGETS_SERVICE",
+      "from": "DOMAIN_ROUTE",
+      "to": "SERVICE_INSTANCE",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "ENV_RUNS_SERVICE",
+      "from": "ENVIRONMENT",
+      "to": "SERVICE_INSTANCE",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "SERVICE_REALIZES_APP",
+      "from": "SERVICE_INSTANCE",
+      "to": "APPLICATION",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "REPO_PRODUCES_ARTIFACT",
+      "from": "REPOSITORY",
+      "to": "ARTIFACT",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "RELEASE_REFERENCES_ARTIFACT",
+      "from": "RELEASE",
+      "to": "ARTIFACT",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "DEPLOYMENT_INSTALLS_ARTIFACT",
+      "from": "DEPLOYMENT",
+      "to": "ARTIFACT",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "DEPLOYMENT_TARGETS_ENV",
+      "from": "DEPLOYMENT",
+      "to": "ENVIRONMENT",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "DEPLOYMENT_OBSERVED_SERVICE",
+      "from": "DEPLOYMENT",
+      "to": "SERVICE_INSTANCE",
+      "cardinality_context": "0..N",
+      "default_state": "NOT_EVALUATED"
+    }
+  ],
+  "plan_relation_types": [
+    {
+      "type": "DESIGN_JUSTIFIES_WORK",
+      "from": "PLAN-DESIGN",
+      "to": "PLAN-DEVELOPMENT",
+      "cardinality": "0..N both ways",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "WORK_PRODUCES_DEPLOYABLE",
+      "from": "PLAN-DEVELOPMENT",
+      "to": "PLAN-DEPLOYMENT",
+      "cardinality": "0..N both ways",
+      "default_state": "NOT_EVALUATED"
+    },
+    {
+      "type": "DEPLOYMENT_RETURNS_KNOWLEDGE",
+      "from": "PLAN-DEPLOYMENT",
+      "to": "PLAN-DESIGN",
+      "cardinality": "0..N both ways",
+      "default_state": "NOT_EVALUATED"
+    }
+  ],
+  "relation_fields": [
+    "relation_ref",
+    "from_ref",
+    "to_ref",
+    "relation_type",
+    "root_ref",
+    "master_project_ref",
+    "environment_ref",
+    "authority",
+    "source_revision",
+    "valid_from",
+    "valid_to",
+    "evidence_refs",
+    "status",
+    "checkpoint"
+  ],
+  "conversation_fields": [
+    "root_ref",
+    "master_project_ref",
+    "chatgpt_project_ref",
+    "conversation_uuid",
+    "url",
+    "parent_ref",
+    "title",
+    "mission",
+    "scope",
+    "instruction_refs",
+    "instruction_version",
+    "expected_contributions",
+    "observed_contributions",
+    "source_refs",
+    "requirement_refs",
+    "component_refs",
+    "plan_unit_refs",
+    "drive_authority_ref",
+    "work_refs",
+    "original_coverage",
+    "history",
+    "checkpoint"
+  ],
+  "document_roles": [
+    {
+      "role": "00",
+      "label": "Identité et gouvernance",
+      "physical_creation": "only if demonstrated gap and authorized"
+    },
+    {
+      "role": "01",
+      "label": "Socle technique",
+      "physical_creation": "only if demonstrated gap and authorized"
+    },
+    {
+      "role": "02",
+      "label": "Organisation ChatGPT",
+      "physical_creation": "only if demonstrated gap and authorized"
+    },
+    {
+      "role": "03",
+      "label": "Patrimoine des connaissances",
+      "physical_creation": "only if demonstrated gap and authorized"
+    },
+    {
+      "role": "04",
+      "label": "Plan de conception",
+      "physical_creation": "only if demonstrated gap and authorized"
+    },
+    {
+      "role": "05",
+      "label": "Plan de développement",
+      "physical_creation": "only if demonstrated gap and authorized"
+    },
+    {
+      "role": "06",
+      "label": "Plan de déploiement",
+      "physical_creation": "only if demonstrated gap and authorized"
+    },
+    {
+      "role": "07",
+      "label": "Exploitation",
+      "physical_creation": "only if demonstrated gap and authorized"
+    },
+    {
+      "role": "08",
+      "label": "Continuité",
+      "physical_creation": "only if demonstrated gap and authorized"
+    }
+  ],
+  "recipe_refs": [
+    "GH-ADOPT",
+    "GH-README",
+    "GH-APP",
+    "GH-CI",
+    "CT-ORG",
+    "DR-CHKB",
+    "MC-BIND",
+    "MC-GAP",
+    "PL-SUBDOMAIN",
+    "PL-SLUG",
+    "CL-DEPLOY"
+  ],
+  "trace_chain": [
+    "original_message",
+    "atomic_knowledge",
+    "requirement_or_decision",
+    "functional_module_or_feature",
+    "technical_specification",
+    "native_work_unit",
+    "code_revision",
+    "test_evidence",
+    "artifact",
+    "release",
+    "deployment",
+    "runtime_evidence",
+    "returned_knowledge_checkpoint"
+  ],
+  "states": [
+    "NOT_EVALUATED",
+    "DECLARED",
+    "PREPARED",
+    "VERIFIED",
+    "PARTIAL",
+    "DEFERRED",
+    "EXCLUDED",
+    "BLOCKED",
+    "NOT_APPLICABLE"
+  ],
+  "effects_default": "READ_PREPARE",
+  "persistence": "reuse authorized existing stores, CAS and readback; no physical registry, task queue, native IDs, permissions, installation or deployment created by this model",
+  "capitalization": "all levels, all plan units; private originals separate from publishable specifications",
+  "nonregression": {
+    "levels": 12,
+    "branches": 16,
+    "coordinate_families": 9,
+    "controls": 84,
+    "main_pairs": 15,
+    "extended_pairs": 21,
+    "directions": 42,
+    "internal_families": 37,
+    "activities": 209,
+    "recipes": 11,
+    "historical_productions": 68,
+    "historical_functions": 24,
+    "historical_phases": 8
+  }
+}
